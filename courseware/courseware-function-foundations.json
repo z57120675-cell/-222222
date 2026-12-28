@@ -1,0 +1,140 @@
+{
+  "title": "函数基础 · 查漏补缺",
+  "subject": "高中数学",
+  "description": "月白自习室原创基础课件 · 课堂讲解与随堂检查（不计正式验收）",
+  "pages": [
+    {
+      "id": 1,
+      "chapter": "课前诊断",
+      "title": "今天只查漏补缺",
+      "type": "content",
+      "content": "<p>适合已接触定义域、二次函数、单调性和奇偶性的同学。先说方法，遇到不会再回讲解页。</p><div class=\"card\"><h3>课堂目标</h3><ul><li>找到定义域的边界</li><li>结合对称轴和限定区间判断最值</li><li>先查定义域，再验算奇偶性</li></ul></div><p class=\"tip\">随堂题不替代网站专项五题和隔日回测。</p>"
+    },
+    {
+      "id": 2,
+      "chapter": "定义域",
+      "title": "先独立试一题",
+      "type": "question",
+      "question": "函数 f(x)=1/√(x−2) 的定义域是什么？",
+      "options": [
+        "[2,+∞)",
+        "(−∞,2)",
+        "(2,+∞)",
+        "R"
+      ],
+      "correct": 2,
+      "explanation": "根号内必须非负，而且分母不能是 0，合并要求 x−2>0。"
+    },
+    {
+      "id": 3,
+      "chapter": "定义域",
+      "title": "分母和根号的边界",
+      "type": "content",
+      "content": "<p>普通分母要求不等于 0，偶次根号要求根号内 ≥0；当根号在分母，两条件同时满足，必须严格 &gt;0。</p><svg class=\"illustration\" viewBox=\"0 0 340 112\"><line x1=\"25\" y1=\"65\" x2=\"315\" y2=\"65\" stroke=\"#64748b\" stroke-width=\"2\"/><path d=\"M 307 60 L 315 65 L 307 70\" stroke=\"#64748b\" fill=\"none\" stroke-width=\"2\"/><line x1=\"158\" y1=\"65\" x2=\"310\" y2=\"65\" stroke=\"#7954c8\" stroke-width=\"5\"/><circle cx=\"158\" cy=\"65\" r=\"5\" stroke=\"#7954c8\" fill=\"white\" stroke-width=\"2\"/><text x=\"158\" y=\"86\" text-anchor=\"middle\" font-size=\"13\" fill=\"#334155\">2</text><text x=\"235\" y=\"39\" text-anchor=\"middle\" font-size=\"13\" fill=\"#7954c8\">x &gt; 2（不含 2）</text><text x=\"315\" y=\"90\" font-size=\"12\" fill=\"#334155\">x</text></svg><div class=\"card\"><h3>例子</h3><p>√(x−2)：[2,+∞)</p><p>1/√(x−2)：(2,+∞)</p></div>"
+    },
+    {
+      "id": 4,
+      "chapter": "定义域",
+      "title": "两种限制同时处理",
+      "type": "question",
+      "question": "函数 f(x)=√(x+1)/(x−3) 的定义域为？",
+      "options": [
+        "[−1,+∞)",
+        "(−1,3)∪(3,+∞)",
+        "(3,+∞)",
+        "[−1,3)∪(3,+∞)"
+      ],
+      "correct": 3,
+      "explanation": "根号要求 x≥−1，分母要求 x≠3。−1 可以取到，3 必须去掉。"
+    },
+    {
+      "id": 5,
+      "chapter": "二次函数",
+      "title": "拖动顶点，看增减区间",
+      "type": "content",
+      "content": "<p>观察 y=a(x−h)²+k（a=±1）。改变 h 与开口，先预测对称轴，再核对图像上从左到右的方向。</p><p class=\"tip\">把 x 从小到大读；纵坐标下降才叫递减。图只显示 x∈[−3,3]。</p>",
+      "model": "quadratic"
+    },
+    {
+      "id": 6,
+      "chapter": "二次函数",
+      "title": "区间与单调性",
+      "type": "question",
+      "question": "f(x)=(x−1)²+2 在区间 [−3,0] 上怎样变化？",
+      "options": [
+        "单调递减",
+        "单调递增",
+        "先减后增",
+        "无法确定"
+      ],
+      "correct": 0,
+      "explanation": "对称轴 x=1，开口向上，[−3,0] 全在对称轴左侧，因此单调递减。"
+    },
+    {
+      "id": 7,
+      "chapter": "二次函数",
+      "title": "限定区间的最值",
+      "type": "content",
+      "content": "<p>求给定闭区间上的二次函数最值：先找对称轴，再检查顶点是否落在区间内，最后比较两个端点和区间内顶点的函数值。</p><div class=\"method\"><p>f(x)=(x−3)²−4，x∈[0,2]。</p><p>轴 x=3 在区间右侧，区间内单调递减。</p><p>f(0)=5，f(2)=−3，最大值 5，最小值 −3。</p></div><p class=\"tip\">顶点纵坐标 −4 不在本题可取范围内。</p>"
+    },
+    {
+      "id": 8,
+      "chapter": "二次函数",
+      "title": "最值迁移",
+      "type": "question",
+      "question": "f(x)=−(x+1)²+5，x∈[0,2]，最大值与最小值依次是？",
+      "options": [
+        "5，−4",
+        "−4，4",
+        "4，−4",
+        "5，4"
+      ],
+      "correct": 2,
+      "explanation": "轴 x=−1 在区间外，开口向下，区间内递减。f(0)=4，f(2)=−4。"
+    },
+    {
+      "id": 9,
+      "chapter": "奇偶性",
+      "title": "先查定义域，再代入",
+      "type": "content",
+      "content": "<div class='method'><p>第一步：若 x 在定义域，−x 也必须在定义域。</p><p>第二步：把每个 x 替换为 −x，然后化简。</p><p>f(−x)=f(x) 是偶函数；f(−x)=−f(x) 是奇函数。</p></div><div class=\"card\"><h3>混合项示范</h3><p>f(x)=x³+x²，定义域 R。</p><p>f(−x)=−x³+x²，既不恒等于 f(x)，也不恒等于 −f(x)。因此非奇非偶。</p></div><p class=\"tip\">不能只根据最高次项的次数判断。</p>"
+    },
+    {
+      "id": 10,
+      "chapter": "奇偶性",
+      "title": "定义域陷阱",
+      "type": "question",
+      "question": "f(x)=x²，定义域 [−2,3]，它是？",
+      "options": [
+        "偶函数",
+        "奇函数",
+        "既奇又偶",
+        "非奇非偶"
+      ],
+      "correct": 3,
+      "explanation": "3 在定义域而 −3 不在。定义域不关于原点对称，不能是奇函数或偶函数。"
+    },
+    {
+      "id": 11,
+      "chapter": "奇偶性",
+      "title": "混合项独立检查",
+      "type": "question",
+      "question": "f(x)=x³−2x²，定义域 R，是？",
+      "options": [
+        "奇函数",
+        "非奇非偶",
+        "偶函数",
+        "既奇又偶"
+      ],
+      "correct": 1,
+      "explanation": "f(−x)=−x³−2x²。与 f(x)=x³−2x² 和 −f(x)=−x³+2x² 都不恒等。"
+    },
+    {
+      "id": 12,
+      "chapter": "课后接续",
+      "title": "去做独立验收",
+      "type": "content",
+      "content": "<p>回主站知识树，按个人薄弱点选：m07 定义域、m09 单调与最值、m10 二次函数、m11 奇偶性。</p><p>如果并集端点仍不稳定，先回 m02 的独立变式。</p><p class=\"tip\">不把本课随堂作答算正式题库记录。请讲出选法后再做不同题组。</p>"
+    }
+  ]
+}

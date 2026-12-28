@@ -1,0 +1,32 @@
+import assert from 'node:assert/strict';
+import crypto from 'node:crypto';
+import fs from 'node:fs';
+import vm from 'node:vm';
+import svc from './worker/index.js';
+const req=(path,method='GET')=>svc.fetch(new Request('https://example.test'+path,{method}),{});
+const res=await req('/courseware');
+assert.equal(res.status,200);
+const html=await res.text(),script=html.match(/<script>([\s\S]+)<\/script>/)[1];
+const hash=crypto.createHash('sha256').update(script).digest('base64');
+assert.ok(res.headers.get('content-security-policy').includes("'sha256-"+hash+"'"));
+assert.ok(res.headers.get('content-security-policy').includes("connect-src 'none'"));
+assert.ok(!/localStorage|sessionStorage|indexedDB|\/api\/study|fetch\(/.test(script));
+assert.ok(!/<script[^>]*src=/.test(html));
+assert.ok(!html.includes('Courseware QA'));
+assert.equal((await req('/courseware','HEAD')).status,200);
+assert.equal(await (await req('/courseware','HEAD')).text(),'');
+assert.equal((await req('/courseware','POST')).status,405);
+assert.equal((await req('/_qa')).status,404);
+const offline=await req('/courseware/offline.html');
+assert.match(offline.headers.get('content-disposition'),/attachment/);
+assert.equal(await offline.text(),html);
+const input=fs.readFileSync('courseware/player.js','utf8');
+const sandbox={window:{}};vm.runInNewContext(input,sandbox);
+for(const [name,pages] of [['sets-intervals',16],['physics-motion',8]]){
+ const data=JSON.parse(fs.readFileSync('courseware/courseware-'+name+'.json','utf8'));
+ assert.equal(data.pages.length,pages);
+ assert.equal(sandbox.window.YuebaiPlayerValidate(data).length,0);
+}
+assert.ok((await (await req('/')).text()).includes('双屏教学课件'));
+assert.equal((await req('/api/study')).status,401);
+console.log('PASS: separate courseware route, CSP hash, offline download, 24 pages, validator, no progress/storage/network code, no QA route, unchanged auth gate.');

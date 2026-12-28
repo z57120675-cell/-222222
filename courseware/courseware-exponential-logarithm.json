@@ -1,0 +1,125 @@
+{
+  "title": "指数与对数 · 入门桥梁",
+  "subject": "高中数学",
+  "description": "月白自习室原创基础课件 · 课堂讲解与随堂检查（不计正式验收）",
+  "pages": [
+    {
+      "id": 1,
+      "chapter": "起点",
+      "title": "先确认幂运算",
+      "type": "content",
+      "content": "<p>仅用幂运算、指数函数、对数的逆运算关系进入下一课。不要求已经学完函数章节。</p><div class=\"method\"><p>同底幂相乘 aᵐ·aⁿ=aᵐ⁺ⁿ；同底幂相除 aᵐ/aⁿ=aᵐ⁻ⁿ（a≠0）。</p><p>a⁰=1（a≠0），a⁻ⁿ=1/aⁿ。</p></div>"
+    },
+    {
+      "id": 2,
+      "chapter": "起点",
+      "title": "同底幂回忆",
+      "type": "question",
+      "question": "2³×2⁵÷2² 等于？",
+      "options": [
+        "2⁵",
+        "2⁶",
+        "2¹⁰",
+        "2³"
+      ],
+      "correct": 1,
+      "explanation": "同底数相乘指数相加，相除指数相减：3+5−2=6。"
+    },
+    {
+      "id": 3,
+      "chapter": "指数函数",
+      "title": "底数改变，方向改变",
+      "type": "content",
+      "content": "<p>指数函数 y=bˣ，条件 b&gt;0、b≠1，定义域 R，值域 (0,+∞)，过 (0,1)。</p><div class=\"card\"><h3>底数决定单调性</h3><p>b&gt;1 时递增；0&lt;b&lt;1 时递减。</p></div><p class=\"tip\">x 可以为负，但函数值始终为正。</p>"
+    },
+    {
+      "id": 4,
+      "chapter": "指数函数",
+      "title": "负指数比较",
+      "type": "question",
+      "question": "比较 (1/2)² 与 (1/2)⁻¹，哪一个较大？",
+      "options": [
+        "前者",
+        "两者相等",
+        "不能判断",
+        "后者"
+      ],
+      "correct": 3,
+      "explanation": "(1/2)²=1/4，(1/2)⁻¹=2；也可用底数在 0 和 1 之间的指数函数单调递减。"
+    },
+    {
+      "id": 5,
+      "chapter": "对数",
+      "title": "对数是反问指数",
+      "type": "content",
+      "content": "<p>2³=8 ⇔ log₂8=3。</p><p>问法从「底数 2 的 3 次方是多少」变成「底数 2 的几次方等于 8」。</p><div class=\"method\"><p>log_b N=x ⇔ bˣ=N</p><p>条件：b&gt;0、b≠1、N&gt;0。</p></div>"
+    },
+    {
+      "id": 6,
+      "chapter": "对数",
+      "title": "逆运算独立检查",
+      "type": "question",
+      "question": "log₃(1/9) 等于？",
+      "options": [
+        "−2",
+        "2",
+        "1/2",
+        "−1"
+      ],
+      "correct": 0,
+      "explanation": "3⁻²=1/9，因此 log₃(1/9)=−2。"
+    },
+    {
+      "id": 7,
+      "chapter": "图像",
+      "title": "两条互为反函数的图像",
+      "type": "content",
+      "content": "<p>切换底数 b=2 或 b=1/2。观察指数与对数图像关于 y=x 对称。点 (1,b) 在指数函数上，对应 (b,1) 在对数函数上。</p><p class=\"tip\">使用等比例坐标；对数曲线只在 x&gt;0 绘制。</p>",
+      "model": "exp-log"
+    },
+    {
+      "id": 8,
+      "chapter": "图像",
+      "title": "读定义域",
+      "type": "question",
+      "question": "y=log₂(x−3) 的定义域为？",
+      "options": [
+        "[3,+∞)",
+        "R",
+        "(3,+∞)",
+        "(−∞,3)"
+      ],
+      "correct": 2,
+      "explanation": "真数 x−3 必须严格大于 0，所以 x>3。"
+    },
+    {
+      "id": 9,
+      "chapter": "运算",
+      "title": "对数的和差怎么来的",
+      "type": "content",
+      "content": "<p>当 M,N&gt;0 且合法底数相同：</p><div class=\"method\"><p>log_b M + log_b N = log_b(MN)</p><p>log_b M − log_b N = log_b(M/N)</p><p>理由：若 M=bᵘ、N=bᵛ，则 MN=bᵘ⁺ᵛ。</p></div><p class=\"tip\">不能写成 log_b(M+N)；真数相乘才对应对数相加。</p>"
+    },
+    {
+      "id": 10,
+      "chapter": "运算",
+      "title": "一题综合",
+      "type": "question",
+      "question": "log₂4 + log₂8 − log₂2 等于？",
+      "options": [
+        "5",
+        "4",
+        "2",
+        "3"
+      ],
+      "correct": 1,
+      "explanation": "2+3−1=4。也可化为 log₂(4×8÷2)=log₂16=4。"
+    },
+    {
+      "id": 11,
+      "chapter": "课后接续",
+      "title": "独立五题以后再推进",
+      "type": "content",
+      "content": "<p>回主站 m12 幂与指数 → m13 指数函数 → m14 对数。已会的运算用独立题跳过讲解，遇到真数和底数边界错误就回查条件。</p><p class=\"tip\">本课不覆盖全部指数对数方程、不等式或综合应用。</p>"
+    }
+  ]
+}

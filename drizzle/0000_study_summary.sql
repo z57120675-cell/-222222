@@ -1,0 +1,20 @@
+CREATE TABLE study_summary (
+  learner TEXT PRIMARY KEY NOT NULL,
+  revision TEXT NOT NULL,
+  updated_beijing TEXT NOT NULL,
+  study_day TEXT NOT NULL,
+  daily_totals TEXT NOT NULL,
+  next_step TEXT NOT NULL,
+  latest_answer TEXT NOT NULL,
+  previous_2 TEXT NOT NULL,
+  previous_3 TEXT NOT NULL,
+  previous_4 TEXT NOT NULL,
+  previous_5 TEXT NOT NULL,
+  review_plan TEXT NOT NULL,
+  mathematics TEXT NOT NULL,
+  japanese TEXT NOT NULL,
+  physics TEXT NOT NULL,
+  chemistry TEXT NOT NULL,
+  biology TEXT NOT NULL,
+  chinese TEXT NOT NULL
+);

@@ -1,0 +1,79 @@
+{
+  "title": "匀速直线运动",
+  "subject": "高中物理",
+  "description": "月白自习室示范课件 · 匀速直线运动专题（用于验证播放器通用性）",
+  "pages": [
+    {
+      "id": 1,
+      "chapter": "导入",
+      "title": "匀速直线运动",
+      "type": "content",
+      "content": "<div class='cover'><h1>匀速直线运动</h1><p class='subtitle'>高中物理基础专题</p><div class='intro'><p>本课件介绍匀速直线运动的概念、公式与图像。</p><p>用于验证播放器对其他学科课件的通用支持。</p><p class='hint'>支持横屏 / 竖屏 · 可全屏观看</p></div></div>"
+    },
+    {
+      "id": 2,
+      "chapter": "基本概念",
+      "title": "什么是匀速直线运动",
+      "type": "content",
+      "content": "<h2>匀速直线运动</h2><p>物体在一条直线上运动，如果在任意相等的时间内通过的位移都相等，这种运动称为<strong>匀速直线运动</strong>。</p><div class='card'><h3>特点</h3><ul><li>轨迹是直线</li><li>速度大小和方向都不变</li><li>加速度为零</li></ul></div><p class='note'>匀速直线运动是最简单的机械运动形式。</p>"
+    },
+    {
+      "id": 3,
+      "chapter": "基本概念",
+      "title": "速度与位移公式",
+      "type": "content",
+      "content": "<h2>基本公式</h2><div class='method'><h3>速度</h3><p class='math'>v = s / t</p><p>速度等于位移与时间的比值。</p></div><div class='method'><h3>位移</h3><p class='math'>s = vt</p><p>已知速度和时间，可求位移。</p></div><div class='tip'>规定正方向，s 为从起点计的有正负的位移，v 为有正负的速度，t 为经过的时间。</div>"
+    },
+    {
+      "id": 4,
+      "chapter": "图像",
+      "title": "s-t 图像",
+      "type": "content",
+      "content": "<h2>位移-时间图像</h2><p>匀速直线运动的 s-t 图像是一条直线。本图示例为沿正方向运动；反方向运动时斜率为负。</p><svg viewBox='0 0 280 160' class='illustration'><line x1='40' y1='130' x2='260' y2='130' stroke='#6b7280' stroke-width='2'/><line x1='40' y1='130' x2='40' y2='20' stroke='#6b7280' stroke-width='2'/><line x1='40' y1='130' x2='220' y2='40' stroke='#8b5cf6' stroke-width='3'/><text x='250' y='145' font-size='12' fill='#6b7280'>t</text><text x='15' y='25' font-size='12' fill='#6b7280'>s</text><text x='100' y='100' font-size='13' fill='#7c3aed'>斜率 = 速度</text></svg><p class='caption'>直线的斜率表示速度，斜率的绝对值表示速率。</p>"
+    },
+    {
+      "id": 5,
+      "chapter": "课堂提问",
+      "title": "课堂提问 · 速度计算",
+      "type": "question",
+      "question": "一物体做匀速直线运动，2 s 内通过的位移为 10 m，则其速度为？",
+      "options": [
+        "2 m/s",
+        "5 m/s",
+        "10 m/s",
+        "20 m/s"
+      ],
+      "correct": 1,
+      "explanation": "由 v = s / t = 10 m / 2 s = 5 m/s。"
+    },
+    {
+      "id": 6,
+      "chapter": "综合练习",
+      "title": "独立练习",
+      "type": "question",
+      "question": "某汽车沿规定正方向以 20 m/s 的速度匀速行驶，5 s 内通过的位移是？",
+      "options": [
+        "4 m",
+        "25 m",
+        "100 m",
+        "1000 m"
+      ],
+      "correct": 2,
+      "explanation": "s = vt = 20 m/s × 5 s = 100 m。"
+    },
+    {
+      "id": 7,
+      "chapter": "总结",
+      "title": "知识总结",
+      "type": "content",
+      "content": "<h2>知识总结</h2><div class='summary'><div class='sum-item'><h3>定义</h3><p>任意相等时间内位移相等的直线运动</p></div><div class='sum-item'><h3>公式</h3><p>v = s/t ， s = vt</p></div><div class='sum-item'><h3>图像</h3><p>s-t 图像为直线，斜率表示速度，斜率绝对值表示速率</p></div></div><p class='end-note'>本课件用于验证播放器对不同学科内容的支持能力。</p>"
+    },
+    {
+      "id": 8,
+      "chapter": "总结",
+      "title": "课件浏览结束",
+      "type": "content",
+      "content": "<div class='cover end'><h1>课件浏览结束</h1><p class='subtitle'>匀速直线运动专题</p><div class='intro'><p>本专题课件可供回看。</p><p>浏览课件不等于已掌握知识点，建议结合老师讲解与独立练习进行巩固。</p><p class='hint'>可根据需要返回任意页面复习</p></div></div>"
+    }
+  ]
+}

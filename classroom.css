@@ -1,0 +1,79 @@
+
+.labEntry{width:100%;text-align:left;padding:0 16px 0 0;gap:16px;justify-content:flex-start;border:1px solid #dbd0f3;border-radius:19px;overflow:hidden;background:linear-gradient(110deg,#f1e9ff,#fff 75%);box-shadow:var(--shade)}
+.labEntry b{display:block;color:#4b308e;font-size:1.12rem;margin-bottom:3px}
+.labEntry small{display:block;color:#625679}
+.labPic{background-size:309% 206%;display:block;aspect-ratio:1/1;width:84px;flex:none}
+.labEntry .labPic{width:94px;mask-image:linear-gradient(90deg,#000 87%,transparent)}
+.mathLab{max-width:1020px;margin:0 auto;gap:16px}
+.mathLab h1{letter-spacing:.02em}
+.labTabs,.labStrip,.labAnswers{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.labTabs{background:#e8e4f5;border-radius:16px;gap:4px;padding:5px}
+.labTabs button{min-height:44px;border-radius:12px;color:#544a70;font-size:1rem}
+.labTabs button[aria-pressed=true]{background:#fff;color:#613bae;font-weight:700;box-shadow:0 2px 7px #3a136611}
+.labScene{isolation:isolate;border:1.5px solid #ddd7ed;border-radius:17px;overflow:hidden;justify-content:start;background:#fff;gap:15px;text-align:left}
+.labScene .labPic{width:clamp(72px,8vw,102px);clip-path:polygon(0 0,100% 0,89% 100%,0 100%);align-self:stretch}
+.labScene[aria-pressed=true]{outline:2px solid #7d55ce;outline-offset:-2px;background:#f6f1ff;color:#4c268a}
+.labScene strong{display:block;font-size:1.06rem;margin-top:4px}
+.labPrompt{display:flex;justify-content:space-between;align-items:center;background:#f6f2ff;border-radius:21px 21px 0 0;gap:12px;padding:13px 24px;border-bottom:1px solid #e2daf6}
+.labPrompt .txt{flex:none}
+.labPrompt b{color:#5a36a6}
+.labGrid{display:grid;grid-template-columns:minmax(0,1.36fr) minmax(0,1fr)}
+.labLeft,.labRight{min-width:0;padding:21px 24px}
+.labRight{border-left:1px solid #eee9f8;justify-content:center;gap:14px}
+.labFormula{font:600 1.5rem/1.6 Georgia,'Times New Roman',serif;text-align:center;color:#4b3592;padding:2px 0 8px;letter-spacing:.015em}
+.labPlot{background:#fbfaff;border:1px solid #efebf8;overflow:hidden;border-radius:18px;touch-action:none;user-select:none;cursor:crosshair;position:relative;line-height:0}
+.labPlot:active{cursor:grabbing}
+.labPlot svg{width:100%;height:auto;display:block;pointer-events:none}
+.labHint{margin:6px 2px 11px}
+.labReading{padding:12px 16px;border-radius:13px;background:#f1f8f7;color:#155c58;line-height:1.6}
+.labReading b{font-size:1.04rem}
+.labReading p{color:#365e61;margin-top:3px}
+.labInputs,.labField{display:grid;gap:12px}
+.labField{gap:7px;font-weight:600;font-size:.95rem}
+.labPicks{display:flex;gap:6px}
+.labPicks button{padding:7px 4px;min-height:44px;min-width:0;flex:1 0 auto;border:1px solid #ded9ea;border-radius:11px;font-size:1rem}
+.labPicks button[aria-pressed=true],.labInputs button[aria-pressed=true]{color:#fff;background:#6849bb;border-color:#6849bb}
+.labRange{display:grid;grid-template-columns:64px 1fr 40px;align-items:center;gap:8px}
+.labRange span{font-size:.94rem}
+.labRange output{color:#643ea8;text-align:center;background:#f2eefd;border-radius:8px;font-weight:700;font-variant-numeric:tabular-nums}
+.labRange input[type=range]{min-width:0;height:42px;padding:0;margin:0;cursor:pointer}
+.labTick{display:flex;font-weight:500}
+.labFeedback,.labWhy{font-size:1rem;line-height:1.65}
+.labFeedback summary,.labWhy summary{color:#633ba4;cursor:pointer;min-height:38px;font-size:1rem;font-weight:600}
+.labFeedback.solved{background:#fff5e6;padding:12px;border-radius:12px;color:#794616}
+.labWhy{border-top:1px solid #ebe6f6;padding-top:12px}
+.labWhy p,.labFeedback p{padding:4px 0}
+.labQuiz:focus,.labGrade:focus{outline:none}
+.labAnswers button{min-height:54px;border:1px solid #e1dbef;border-radius:14px;justify-content:flex-start;padding:11px 14px;text-align:left}
+.labAnswers button b{display:grid;place-items:center;min-width:28px;height:28px;background:#eee8fc;color:#633da9;border-radius:8px}
+.labAnswers .right{color:#155b51;border-color:#409788;background:#effaf5}
+.labAnswers .miss{color:#9f3848;border-color:#c7666d;background:#fff6f5}
+.labGrade{display:flex;align-items:center;gap:14px}
+.labGrade:empty{display:none}
+.labGrade .labPic{border-radius:16px}
+.labExam .grow{flex-basis:165px}
+@media(hover:hover){.labScene:hover,.labEntry:hover,.labPicks button:hover,.labAnswers button:hover{border-color:#8a65d2}}
+@media(max-width:810px){
+.mathLab{gap:12px}.labGrid{grid-template-columns:1fr}.labLeft,.labRight{padding:15px 18px}.labRight{border:0;padding-top:0}
+.labPlot{max-width:490px;margin:auto}.labScene{gap:6px}.labScene .labPic{width:64px}.labScene strong{font-size:.94rem}
+.labAnswers{grid-template-columns:1fr;gap:8px}.labEntry .labPic{width:82px}.labEntry{gap:10px}
+}
+@media(max-width:600px){
+.mathLab h1{font-size:1.35rem}.labStrip{gap:7px}.labTabs button{font-size:.93rem}.labScene{position:relative;flex-direction:column;align-items:center;gap:0;text-align:center;border-radius:13px}
+.labScene .labPic{width:100%;height:clamp(57px,17vw,98px);aspect-ratio:auto;clip-path:none;background-size:306% auto}
+.labScene .p0,.labScene .p1,.labScene .p2{background-position-y:11%!important}
+.labScene .p3,.labScene .p4,.labScene .p5{background-position-y:89%!important}
+.labScene strong{font-size:.875rem;margin:7px 0;line-height:1.4}.labScene small{position:absolute;left:3px;top:3px;font-size:.75rem;color:#4c337e;background:#fffe;border-radius:6px;padding:1px 4px}
+.labPrompt{padding:11px 14px;gap:6px}.labPrompt b{display:none}.labLeft,.labRight{padding:10px 12px}.labRight{padding-top:0;gap:11px}.labFormula{font-size:1.28rem;line-height:1.3;padding-bottom:8px}
+.labInputs{gap:9px}.labPicks{gap:4px}.labPicks button{font-size:.94rem}.labReading{padding:9px 11px}.labReading b{font-size:1rem}.labHint{margin-bottom:7px}
+.labExam .grow{flex-basis:130px}.labGrade .labPic{width:64px}.labQuiz .between{flex-wrap:wrap}.labEntry b{font-size:1.04rem}
+}
+
+.labSuccess:not([hidden]){display:flex;gap:12px;align-items:center;padding-top:11px;color:#5b3b96;font-size:1rem}
+.labSuccess .labPic{width:68px;border-radius:13px}
+@keyframes labSpinMotion{0%{transform:rotate(-180deg)}100%{transform:rotate(0deg)}}
+@keyframes labFoldMotion{0%{transform:scaleX(-1)}100%{transform:scaleX(1)}}
+@media(prefers-reduced-motion:no-preference){
+.spinLab{animation:labSpinMotion 1.3s ease-in-out both}
+.foldLab{animation:labFoldMotion 1.1s ease-in-out both}
+}

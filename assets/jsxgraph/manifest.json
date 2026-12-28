@@ -1,0 +1,29 @@
+{
+  "name": "jsxgraph",
+  "version": "1.14.4",
+  "source": "https://github.com/jsxgraph/jsxgraph",
+  "tarball": "https://registry.npmjs.org/jsxgraph/-/jsxgraph-1.14.4.tgz",
+  "integrity": "sha512-RefWP1eJxgbOdKXCXbEUnwb+t+CX9kzqg6zWblTSVPa9liBSCS805WdfY7XRxv0wnpdMMkJUGkXf/FJHa54Qxw==",
+  "files": {
+    "jsxgraphcore.js": {
+      "bytes": 996717,
+      "sha256": "b45b9040a63b888f90eefb3514f47b25be94e0f785379452ccacffcf924e26b6"
+    },
+    "jsxgraph.css": {
+      "bytes": 4822,
+      "sha256": "03899cf509a058c131b898f3ffaf01e99f26bd91c681515647c76ded470562ee"
+    },
+    "LICENSE.MIT": {
+      "bytes": 1201,
+      "sha256": "43e325001487de7f09745fbe086b054bb1b70d4ab58060e87153849365b23ff1"
+    },
+    "LICENSE.LGPL": {
+      "bytes": 7652,
+      "sha256": "e3a994d82e644b03a792a930f574002658412f62407f5fee083f2555c5f23118"
+    },
+    "jsxgraphcore.js.LICENSE.txt": {
+      "bytes": 127,
+      "sha256": "7f15c10b7ed23971076d2eae092f817ff481e14cfe9fd9ecf61be5345e9981ca"
+    }
+  }
+}

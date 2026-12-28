@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>课件播放器自动化测试</title>
+<link rel="stylesheet" href="player.css">
+<style>
+  body { font-family: sans-serif; padding: 20px; }
+  #results { white-space: pre-wrap; font-family: monospace; background: #f5f5f5; padding: 16px; border-radius: 8px; }
+  .pass { color: green; }
+  .fail { color: red; }
+  #p1, #p2 { height: 200px; border: 1px solid #ccc; margin: 8px 0; }
+</style>
+</head>
+<body>
+<h1>自动化测试</h1>
+<div id="results">运行中...</div>
+<div id="p1"></div>
+<div id="p2"></div>
+<script src="player.js"></script>
+<script>
+(async function () {
+  const results = [];
+  function assert(name, cond, detail) {
+    results.push({ name, pass: !!cond, detail: detail || '' });
+  }
+
+  // 1. 校验：correct 必须为整数
+  const badFloat = { title: 'T', pages: [{ title: 'P', type: 'question', question: 'Q', options: ['A','B'], correct: 1.5, explanation: 'E' }] };
+  const errs1 = YuebaiPlayerValidate(badFloat);
+  assert('correct 必须为整数', errs1.some(e => e.includes('整数')), errs1.join(';'));
+
+  // 2. 校验：options 必须全为字符串
+  const badOpt = { title: 'T', pages: [{ title: 'P', type: 'question', question: 'Q', options: ['A', 123], correct: 0, explanation: 'E' }] };
+  const errs2 = YuebaiPlayerValidate(badOpt);
+  assert('options 必须为字符串', errs2.some(e => e.includes('字符串')), errs2.join(';'));
+
+  // 3. 校验：空课件
+  const empty = { title: 'T', pages: [] };
+  const errs3 = YuebaiPlayerValidate(empty);
+  assert('空课件检测', errs3.some(e => e.includes('为空')), errs3.join(';'));
+
+  // 4. 安全属性：禁止 style
+  const dirty = '<div style="color:red" onclick="alert(1)">text</div><svg viewBox="0 0 10 10"><circle cx="5" cy="5" r="2"/></svg><sub>2</sub>';
+  // 通过创建临时播放器触发 sanitize（内部函数不导出，通过 content 渲染间接验证）
+  const testData = {
+    title: '安全测试',
+    pages: [{
+      title: '测试页',
+      type: 'content',
+      content: dirty
+    }]
+  };
+  const p1 = new YuebaiPlayer('#p1', { initialData: testData });
+  const rendered = document.querySelector('#p1 .content');
+  const hasStyle = rendered && rendered.querySelector('[style]');
+  const hasOnclick = rendered && rendered.innerHTML.includes('onclick');
+  const hasViewBox = rendered && rendered.querySelector('svg') && rendered.querySelector('svg').getAttribute('viewBox') === '0 0 10 10';
+  const hasSub = rendered && rendered.querySelector('sub');
+  assert('禁止 style 属性', !hasStyle, 'style 被过滤');
+  assert('禁止 onclick', !hasOnclick, 'onclick 被过滤');
+  assert('viewBox 大小写保留', hasViewBox, 'viewBox 正确');
+  assert('sub 标签保留', !!hasSub, '上下标可用');
+  p1.destroy();
+
+  // 5. 多实例 ID 与单选按钮隔离
+  const qData = {
+    title: '多实例',
+    pages: [{
+      title: '题',
+      type: 'question',
+      question: '选A',
+      options: ['A','B'],
+      correct: 0,
+      explanation: '解析'
+    }]
+  };
+  const pA = new YuebaiPlayer('#p1', { initialData: qData });
+  const pB = new YuebaiPlayer('#p2', { initialData: qData });
+  const radiosA = document.querySelectorAll('#p1 input[type=radio]');
+  const radiosB = document.querySelectorAll('#p2 input[type=radio]');
+  assert('多实例单选 name 不同', radiosA[0] && radiosB[0] && radiosA[0].name !== radiosB[0].name, radiosA[0]?.name + ' vs ' + radiosB[0]?.name);
+  const idsA = Array.from(document.querySelectorAll('#p1 [id]')).map(el => el.id);
+  const idsB = Array.from(document.querySelectorAll('#p2 [id]')).map(el => el.id);
+  const overlap = idsA.filter(id => idsB.includes(id));
+  assert('多实例元素 ID 不冲突', overlap.length === 0, '冲突ID: ' + overlap.join(','));
+
+  // 6. 销毁方法
+  pA.destroy();
+  assert('销毁后容器清空', document.querySelector('#p1').innerHTML.trim() === '', 'innerHTML empty');
+  pB.destroy();
+
+  // 7. Map 章节（特殊名）
+  const special = {
+    title: '特殊章节',
+    pages: [
+      { title: '页1', type: 'content', content: '<p>a</p>', chapter: 'constructor' },
+      { title: '页2', type: 'content', content: '<p>b</p>', chapter: '__proto__' }
+    ]
+  };
+  const pS = new YuebaiPlayer('#p1', { initialData: special });
+  const tocItems = document.querySelectorAll('#p1 .toc-item');
+  assert('特殊章节名不崩溃', tocItems.length >= 2, 'toc items: ' + tocItems.length);
+  pS.destroy();
+
+  // 输出
+  const out = document.getElementById('results');
+  out.innerHTML = '';
+  let passCount = 0;
+  results.forEach(r => {
+    const line = document.createElement('div');
+    line.className = r.pass ? 'pass' : 'fail';
+    line.textContent = (r.pass ? '[PASS] ' : '[FAIL] ') + r.name + (r.detail ? ' — ' + r.detail : '');
+    out.appendChild(line);
+    if (r.pass) passCount++;
+  });
+  const summary = document.createElement('div');
+  summary.style.marginTop = '12px';
+  summary.style.fontWeight = 'bold';
+  summary.textContent = `总计：${passCount}/${results.length} 通过`;
+  out.appendChild(summary);
+  window.__testResults = { pass: passCount, total: results.length, results };
+})();
+</script>
+<script>
+(function(){
+ const a=[];function test(name,ok){a.push([name,!!ok]);}
+ const lesson={title:'<img src=x onerror=alert(1)>',pages:[
+ {type:'content',title:'<img src=x onerror=alert(1)>',chapter:'__proto__',content:'<div class="modal card" id="bad" style="color:red"><img src="/_forbidden"><script>alert(1)<\/script><svg viewBox="0 0 10 10"><circle fill="url(/_forbidden)" cx="5" cy="5" r="2"/><foreignObject><img src="/_forbidden"></foreignObject></svg><sup>2</sup></div>'},
+ {type:'question',title:'题目',question:'Q',options:['<b>A</b>','B'],correct:1,explanation:'<img src=x onerror=alert(1)>'}
+ ]};
+ const p=new YuebaiPlayer('#p1',{initialData:lesson,builtIn:[{name:'test',data:lesson}]});
+ const main=p.els.main;
+ test('inert nodes and unsafe paint rejected',!main.querySelector('img,script,foreignObject,[id],[style],.modal,[fill]'));
+ test('SVG namespace and viewBox',main.querySelector('svg')?.namespaceURI==='http://www.w3.org/2000/svg'&&main.querySelector('svg')?.getAttribute('viewBox')==='0 0 10 10');
+ test('title is literal',main.querySelector('.page-title').textContent===lesson.title);
+ test('bad chapter rejected',YuebaiPlayerValidate({title:'T',pages:[{type:'content',title:'T',content:'a',chapter:{}}]}).length>0);
+ test('invalid import preserves page',!p.load({title:'empty',pages:[]})&&p.pages.length===2&&p.current===0&&main.querySelector('svg'));
+ p.next();
+ test('answer hidden',!main.querySelector('.feedback,.correct')&&main.querySelector('.btn-primary').disabled);
+ main.querySelectorAll('input[type=radio]')[1].click();
+ test('selected before submit',!main.querySelector('.feedback')&&!main.querySelector('.btn-primary').disabled);
+ main.querySelector('.btn-primary').click();
+ test('correct feedback literal',main.querySelector('.feedback.correct')?.textContent.includes(lesson.pages[1].explanation)&&!main.querySelector('.feedback img'));
+ main.querySelector('.btn-secondary').click();
+ test('reset hides',!main.querySelector('.feedback'));
+ main.querySelector('.btn-secondary').click();
+ test('reveal shows answer',main.querySelector('.feedback')?.textContent.includes('答案已揭晓'));
+ const q=new YuebaiPlayer('#p2',{initialData:lesson});
+ p.prev();q.els.next.focus();document.dispatchEvent(new KeyboardEvent('keydown',{key:'ArrowRight',bubbles:true}));
+ test('keyboard instance isolation',p.current===0&&q.current===1);
+ q.destroy();p.destroy();
+ test('destroyed instances clear',!document.querySelector('#p1').children.length&&!document.querySelector('#p2').children.length);
+ const block=document.createElement('pre');block.id='extra';block.textContent=a.map(x=>(x[1]?'PASS ':'FAIL ')+x[0]).join('\n')+'\nExtra: '+a.filter(x=>x[1]).length+'/'+a.length;document.body.append(block);
+})();
+</script>
+</body>
+</html>

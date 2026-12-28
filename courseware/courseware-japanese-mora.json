@@ -1,0 +1,131 @@
+{
+  "title": "日语特殊音拍 · 跟读与回忆",
+  "subject": "高中日语",
+  "description": "月白自习室原创基础课件 · 课堂讲解与随堂检查（不计正式验收）",
+  "pages": [
+    {
+      "id": 1,
+      "chapter": "词汇接续",
+      "title": "今天从「ちょっと」开始",
+      "type": "content",
+      "content": "<p>词义：稍微、一点儿；在具体语境也可委婉表示为难。罗马字 chotto。</p><svg class=\"illustration\" viewBox=\"0 0 340 96\"><rect x=\"76.0\" y=\"12\" width=\"60\" height=\"55\" rx=\"8\" fill=\"#f3edff\" stroke=\"#8b5cf6\"/><text x=\"106.0\" y=\"42\" font-size=\"23\" text-anchor=\"middle\" fill=\"#3b226c\">ちょ</text><text x=\"106.0\" y=\"83\" font-size=\"13\" text-anchor=\"middle\" fill=\"#555555\">1</text><rect x=\"140.0\" y=\"12\" width=\"60\" height=\"55\" rx=\"8\" fill=\"#f3edff\" stroke=\"#8b5cf6\"/><text x=\"170.0\" y=\"42\" font-size=\"23\" text-anchor=\"middle\" fill=\"#3b226c\">っ</text><text x=\"170.0\" y=\"83\" font-size=\"13\" text-anchor=\"middle\" fill=\"#555555\">2</text><rect x=\"204.0\" y=\"12\" width=\"60\" height=\"55\" rx=\"8\" fill=\"#f3edff\" stroke=\"#8b5cf6\"/><text x=\"234.0\" y=\"42\" font-size=\"23\" text-anchor=\"middle\" fill=\"#3b226c\">と</text><text x=\"234.0\" y=\"83\" font-size=\"13\" text-anchor=\"middle\" fill=\"#555555\">3</text></svg><p class=\"tip\">三拍：拗音ちょ占一拍，小っ也占一拍。图示是计拍，不是声调曲线。</p>"
+    },
+    {
+      "id": 2,
+      "chapter": "促音与拗音",
+      "title": "小假名的两种规则",
+      "type": "content",
+      "content": "<p>ち+小ょ 组合成 ちょ（cho），是一拍。小っ 表示后续辅音的促音，给它留一拍，不单独读成 tsu。</p><div class=\"card\"><h3>口头跟读</h3><p>先听课件/乔伊老师原音；缺少原音时，将下列请求截图或复制给 Muse：</p><p>请用日语自然读「ちょっと」两遍，再稍慢读一遍，并指出ちょ与っ的音拍。请让我先听，再核对假名。</p></div><p class=\"tip\">本页没有生成音频，不能据此判断你的发音是否准确。</p>"
+    },
+    {
+      "id": 3,
+      "chapter": "促音与拗音",
+      "title": "音拍独立判断",
+      "type": "question",
+      "question": "「ちょっと」一共几拍？",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "correct": 1,
+      "explanation": "ちょ／っ／と，共 3 拍。两个字符组成的拗音只占一拍。"
+    },
+    {
+      "id": 4,
+      "chapter": "促音与拗音",
+      "title": "近音区分",
+      "type": "content",
+      "content": "<p>きょう（今日）= kyou；きゅう（如 九）= kyuu。先区分 きょ 与 きゅ，再注意末尾长音的一拍。</p><svg class=\"illustration\" viewBox=\"0 0 340 96\"><rect x=\"108.0\" y=\"12\" width=\"60\" height=\"55\" rx=\"8\" fill=\"#f3edff\" stroke=\"#8b5cf6\"/><text x=\"138.0\" y=\"42\" font-size=\"23\" text-anchor=\"middle\" fill=\"#3b226c\">きょ</text><text x=\"138.0\" y=\"83\" font-size=\"13\" text-anchor=\"middle\" fill=\"#555555\">1</text><rect x=\"172.0\" y=\"12\" width=\"60\" height=\"55\" rx=\"8\" fill=\"#f3edff\" stroke=\"#8b5cf6\"/><text x=\"202.0\" y=\"42\" font-size=\"23\" text-anchor=\"middle\" fill=\"#3b226c\">う</text><text x=\"202.0\" y=\"83\" font-size=\"13\" text-anchor=\"middle\" fill=\"#555555\">2</text></svg><svg class=\"illustration\" viewBox=\"0 0 340 96\"><rect x=\"108.0\" y=\"12\" width=\"60\" height=\"55\" rx=\"8\" fill=\"#f3edff\" stroke=\"#8b5cf6\"/><text x=\"138.0\" y=\"42\" font-size=\"23\" text-anchor=\"middle\" fill=\"#3b226c\">きゅ</text><text x=\"138.0\" y=\"83\" font-size=\"13\" text-anchor=\"middle\" fill=\"#555555\">1</text><rect x=\"172.0\" y=\"12\" width=\"60\" height=\"55\" rx=\"8\" fill=\"#f3edff\" stroke=\"#8b5cf6\"/><text x=\"202.0\" y=\"42\" font-size=\"23\" text-anchor=\"middle\" fill=\"#3b226c\">う</text><text x=\"202.0\" y=\"83\" font-size=\"13\" text-anchor=\"middle\" fill=\"#555555\">2</text></svg><div class=\"card\"><h3>Muse 跟读请求</h3><p>请分别读「きょう」「きゅう」自然速度与慢速度，保持长音。先不要把答案拼写发出来，让我听辨。</p></div>"
+    },
+    {
+      "id": 5,
+      "chapter": "促音与拗音",
+      "title": "假名回忆",
+      "type": "question",
+      "question": "不看前页，选择罗马字 chotto 对应的假名。",
+      "options": [
+        "ちよっと",
+        "ちょと",
+        "ちょっと",
+        "ちゅっと"
+      ],
+      "correct": 2,
+      "explanation": "cho 写为 ちょ（小ょ），tt 提醒促音 っ，所以是 ちょっと。"
+    },
+    {
+      "id": 6,
+      "chapter": "长音",
+      "title": "长音不能省掉",
+      "type": "content",
+      "content": "<p>がっこう（学校）= gakkou，四拍。后段こう通常读成长音 /koː/；不要把最后的う少写。</p><svg class=\"illustration\" viewBox=\"0 0 340 96\"><rect x=\"44.0\" y=\"12\" width=\"60\" height=\"55\" rx=\"8\" fill=\"#f3edff\" stroke=\"#8b5cf6\"/><text x=\"74.0\" y=\"42\" font-size=\"23\" text-anchor=\"middle\" fill=\"#3b226c\">が</text><text x=\"74.0\" y=\"83\" font-size=\"13\" text-anchor=\"middle\" fill=\"#555555\">1</text><rect x=\"108.0\" y=\"12\" width=\"60\" height=\"55\" rx=\"8\" fill=\"#f3edff\" stroke=\"#8b5cf6\"/><text x=\"138.0\" y=\"42\" font-size=\"23\" text-anchor=\"middle\" fill=\"#3b226c\">っ</text><text x=\"138.0\" y=\"83\" font-size=\"13\" text-anchor=\"middle\" fill=\"#555555\">2</text><rect x=\"172.0\" y=\"12\" width=\"60\" height=\"55\" rx=\"8\" fill=\"#f3edff\" stroke=\"#8b5cf6\"/><text x=\"202.0\" y=\"42\" font-size=\"23\" text-anchor=\"middle\" fill=\"#3b226c\">こ</text><text x=\"202.0\" y=\"83\" font-size=\"13\" text-anchor=\"middle\" fill=\"#555555\">3</text><rect x=\"236.0\" y=\"12\" width=\"60\" height=\"55\" rx=\"8\" fill=\"#f3edff\" stroke=\"#8b5cf6\"/><text x=\"266.0\" y=\"42\" font-size=\"23\" text-anchor=\"middle\" fill=\"#3b226c\">う</text><text x=\"266.0\" y=\"83\" font-size=\"13\" text-anchor=\"middle\" fill=\"#555555\">4</text></svg><p class=\"tip\">罗马字学习记法可能把长音写成 ō 或 ou；本课以假名准确书写为目标。</p>"
+    },
+    {
+      "id": 7,
+      "chapter": "长音",
+      "title": "学校的假名",
+      "type": "question",
+      "question": "「がっこう」一共几拍？",
+      "options": [
+        "4",
+        "3",
+        "2",
+        "5"
+      ],
+      "correct": 0,
+      "explanation": "が・っ・こ・う，各占一拍。"
+    },
+    {
+      "id": 8,
+      "chapter": "浊音",
+      "title": "点点也会改变读音",
+      "type": "content",
+      "content": "<p>か ka → が ga；さ sa → ざ za；た ta → だ da。同一个词少了浊点可能就不是目标词。</p><div class=\"card\"><h3>复习词</h3><p>にほんじん（日本人）：に・ほ・ん・じ・ん</p><p>だいがくせい（大学生）：だ・い・が・く・せ・い</p></div><p class=\"tip\">在纸上默写，核对小字和浊点，而不只读出大致罗马音。</p>"
+    },
+    {
+      "id": 9,
+      "chapter": "浊音",
+      "title": "书写检查",
+      "type": "question",
+      "question": "选择「日本人」正确的假名。",
+      "options": [
+        "にほんしん",
+        "にほんぢん",
+        "にほじん",
+        "にほんじん"
+      ],
+      "correct": 3,
+      "explanation": "日本人读 にほんじん。注意 じ 上的浊点，且两个 ん 都保留。"
+    },
+    {
+      "id": 10,
+      "chapter": "输出练习",
+      "title": "先写出来，再发给老师",
+      "type": "content",
+      "content": "<p>合上课件，在聊天框或纸上用假名写出以下罗马字；提交后才回翻前页核对：</p><ul><li>chotto</li><li>kyou / kyuu</li><li>gakkou</li><li>nihonjin</li><li>daigakusei</li></ul><p class=\"tip\">这是真正的回忆练习，不要先截图答案。主站日语专项支持独立记录。</p>"
+    },
+    {
+      "id": 11,
+      "chapter": "输出练习",
+      "title": "句子里的助词",
+      "type": "question",
+      "question": "「我是大学生」的基础日语判断句为？",
+      "options": [
+        "わたしをだいがくせいです",
+        "わたしはだいがくせいです",
+        "わたしだいがくせいをです",
+        "わたしがだいがくせいをです"
+      ],
+      "correct": 1,
+      "explanation": "基本判断句 N1はN2です。这里的助词 は 读 wa，书写仍是 は。"
+    },
+    {
+      "id": 12,
+      "chapter": "课后接续",
+      "title": "听说读写分开验收",
+      "type": "content",
+      "content": "<p>课件优先，Muse 可帮助辅助朗读。需要判断声调或自然程度时，与可信日语原音核对。</p><p>回主站 J02 特殊音拍、J03 第一课词汇、J06 判断句等做独立五题；课堂截图可给 Muse 朗读，但不把听过、跟读过算作发音已验收。</p>"
+    }
+  ]
+}

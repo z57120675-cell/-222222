@@ -1,0 +1,16 @@
+.xLabNav{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px;background:#e8e4f5;border-radius:16px;padding:6px}
+.xLabNav button{font-size:.94rem;min-height:44px;padding:7px 5px;border-radius:10px;color:#514767}
+.xLabNav button[aria-pressed=true]{background:#fff;box-shadow:0 2px 8px #39216b1a;color:#5a39a0;font-weight:750}
+.xStudio .labPrompt span{min-width:0}.xStudio .labPrompt strong{color:#563496}
+.xStudio .labPrompt p{font-size:.95rem;margin-top:3px}.xStudio .labRight{justify-content:start}
+.xPlot{background:#fbfaff;border:1px solid #e9e3f4;border-radius:15px;margin:0 auto 12px;max-width:540px;overflow:hidden}
+.xPlot svg{width:100%;height:auto;display:block}
+.xPicks{flex-wrap:wrap}.xPicks button{flex:1 0 70px}
+.xGroup{border:1px solid #e7e0f1;padding:11px;border-radius:13px;display:grid;gap:6px}
+.xGroup .labField{display:grid;grid-template-columns:45px minmax(0,1fr);align-items:center;gap:6px;font-size:.9rem}
+.xGroup .xPicks button{flex:1 1 40px;min-height:42px}.xLegend{display:flex;flex-wrap:wrap;gap:8px 14px;font-weight:650}
+.xTestRow{display:flex;align-items:center;gap:8px;border-top:1px solid var(--border);padding-top:12px}
+.xTestRow>div{flex:1;min-width:0}.xTestRow small{display:block}.xTestRow button{min-height:44px;flex:none}
+.xLab .labFormula{font-size:1.28rem;overflow-wrap:anywhere}
+@media(max-width:760px){.xLabNav{grid-template-columns:repeat(4,minmax(0,1fr));gap:4px}.xLabNav button{font-size:.86rem}.xLab .labRight{padding-top:4px}.xLab .labFormula{font-size:1.12rem}.xTestRow{flex-wrap:wrap}.xTestRow .primary{padding:10px 12px}.xTestRow>div{flex-basis:115px}.xStudio .labPrompt p{font-size:.9rem}}
+.xStudio .labPrompt>button{flex:none;white-space:nowrap;min-width:62px;padding:9px 12px}

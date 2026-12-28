@@ -1,0 +1,11 @@
+.physAllTabs{grid-template-columns:repeat(5,minmax(0,1fr))}
+.resourceLink.primary{color:#fff;display:flex;align-items:center;justify-content:center;text-decoration:none;min-height:46px;text-align:center;padding:11px 16px;line-height:1.45}
+.resourceIntro{background:linear-gradient(130deg,#fff 25%,#edf8f6)}
+.resourceCredit{font-size:.85rem;color:#5d6273;overflow-wrap:anywhere}
+.resourceCredit a{color:#6849bb;text-decoration:underline}
+.resourceTask{border-top:1px solid var(--border);padding-top:12px;gap:8px}
+.resourceTask details{background:#f4f1fb;padding:10px 13px;border-radius:10px}
+.resourceTask details summary{color:#583b99;cursor:pointer;font-weight:600}
+.resourceTask details p{margin-top:8px}
+.resourceMini{border:1px solid #dfdbea;background:#faf9fe;border-radius:12px;padding:12px;gap:8px}
+@media(max-width:600px){.physAllTabs{grid-template-columns:repeat(3,minmax(0,1fr));gap:4px}.physAllTabs button{font-size:.9rem}}

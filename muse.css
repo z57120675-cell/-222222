@@ -1,0 +1,15 @@
+/* Mobile-friendly screenshot area; the payload boundary is the solid inner panel. */
+.muse-card{display:grid;gap:10px;min-width:0;margin:12px 0 14px;padding:12px;border:1px solid #e9d8ef;border-radius:16px;background:#fffafd}
+.muse-shot{display:grid;gap:8px;min-width:0;padding:15px 17px;border:1px solid #decbe9;border-radius:12px;background:#fff;color:#49335e;overflow-wrap:anywhere}
+.muse-head{display:flex;justify-content:space-between;align-items:center;gap:6px;color:#71458d;font-size:1rem;font-weight:750}
+.muse-head small{font-size:.8rem;font-weight:550}
+.muse-kana{font-family:"Hiragino Sans","Yu Gothic","Noto Sans JP",system-ui,sans-serif;font-size:clamp(1.25rem,4vw,1.75rem);font-weight:700;line-height:1.6;letter-spacing:.02em;color:#3e2a58;overflow-wrap:anywhere;word-break:normal}
+.muse-meta{font-size:.92rem;line-height:1.6}.muse-meta b{color:#76518e;margin-right:4px}
+.muse-request{padding-top:8px;border-top:1px solid #eadff0;color:#46395b;font-size:.94rem;line-height:1.65}
+.muse-caption{line-height:1.6}.muse-actions{display:flex;flex-wrap:wrap;gap:7px}.muse-actions button{min-height:44px;max-width:100%;font-size:.86rem}
+.muse-actions button[aria-pressed="true"]{color:#146d5c;background:#eaf8f1;outline:1px solid #bde1d3}
+.muse-status:empty,.muse-fallback[hidden]{display:none}.muse-gate{margin-top:10px;display:flex;flex-wrap:wrap;align-items:center;gap:7px}.muse-gate small{flex-basis:100%;line-height:1.5}
+.v8-entry{padding:18px 20px;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}.v8-entry h2{margin-bottom:3px}.v8-entry>div:first-child{flex:1 1 220px}.v8-actions{display:flex;flex-wrap:wrap;gap:7px}.v8-actions button{white-space:normal}
+@media(max-width:560px){.muse-shot{padding:12px;gap:7px}.muse-card{padding:10px;gap:8px}.muse-actions button:first-child{flex:1 0 100%}.muse-actions button{flex:1 1 120px}.v8-entry{padding:15px}.v8-actions{display:grid;width:100%;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px}.v8-actions button{font-size:.81rem;padding:8px 4px;line-height:1.35;min-width:0;min-height:44px}}
+/* Keep the subject name readable even with long targeted pack titles. */
+@media(max-width:760px){.course>.ico,.course>.name:nth-child(2),.course>.spacer{flex-shrink:0}.course>.name:nth-child(2){white-space:nowrap}.course>.name:last-child{min-width:0;overflow-wrap:anywhere}}

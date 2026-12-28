@@ -1,0 +1,20 @@
+.externalFilters{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.externalFilters label{display:flex;flex-direction:column;gap:6px;color:var(--faint);font-size:.9rem}
+.externalFilters select{width:100%;min-height:44px;border:1px solid var(--border);border-radius:10px;background:#fff;color:var(--text);font:inherit;padding:8px}
+.externalResource{min-width:0;overflow-wrap:anywhere}
+.externalResource h3{margin:0}
+.externalTier{font-size:.78rem;font-weight:600;background:#f0eafe;color:#5b4195;border-radius:8px;padding:4px 8px}
+.externalPending{background:#fff2de;color:#825018}
+.externalCheck{background:#f7f4ff;border:1px solid #e9e1f5;border-radius:12px;padding:12px;display:grid;gap:8px}
+.externalResource p{margin:0}
+.externalResource details{font-size:.9rem}
+.externalResource summary{padding:6px 0;cursor:pointer;color:var(--primary)}
+.externalResource details p{margin:7px 0}
+.externalNodes{display:flex;align-items:center;flex-wrap:wrap;gap:6px}
+.externalNodes .small{flex-basis:100%}
+.externalNodes button{font-size:.84rem;padding:7px 10px;min-height:40px;text-align:left}
+.externalResource a{white-space:normal}
+@media(max-width:370px){.externalFilters{gap:8px}.externalFilters select{font-size:.82rem;padding:6px}}
+
+.externalResource a.primary{color:#fff;text-decoration:none}
+.externalResource a.outline{color:var(--primary);text-decoration:none}
