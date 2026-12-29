@@ -1,0 +1,81 @@
+{
+  "title": "零点与二次不等式",
+  "subject": "数学",
+  "description": "月白原创短课：先作答再看解析；随堂互动不计正式 A/B 验收。",
+  "pages": [
+    {
+      "title": "把方程和不等式分开",
+      "type": "content",
+      "content": "<p>零点是满足 f(x)=0 的 x，不是顶点。二次函数有两个不同零点时，数轴被切成三个区间。</p><p>先求根、标端点，再选符号，不机械背“取中间”。</p>",
+      "id": 1,
+      "chapter": "理解与随堂检查"
+    },
+    {
+      "title": "例：开口向上",
+      "type": "content",
+      "content": "<p>f(x)=(x+2)(x−1)。根为 −2、1。</p><svg viewBox='0 0 320 100' class='illustration'><line x1='15' y1='55' x2='305' y2='55' stroke='#6b7280' stroke-width='2'/><circle cx='105' cy='55' r='5' fill='#6d28d9'/><circle cx='220' cy='55' r='5' fill='#6d28d9'/><text x='105' y='78' text-anchor='middle' font-size='15' fill='#4b3c70'>−2</text><text x='220' y='78' text-anchor='middle' font-size='15' fill='#4b3c70'>1</text><text x='55' y='40' font-size='20' fill='#5b21b6'>+</text><text x='157' y='40' font-size='20' fill='#5b21b6'>−</text><text x='270' y='40' font-size='20' fill='#5b21b6'>+</text></svg><p>f(x)≤0 的解是 [−2,1]；f(x)&lt;0 则去掉端点。</p>",
+      "id": 2,
+      "chapter": "理解与随堂检查"
+    },
+    {
+      "title": "两根与端点",
+      "type": "question",
+      "question": "解 (x−4)(x+1)>0。",
+      "options": [
+        "(−1,4)",
+        "[−1,4]",
+        "(−∞,−1)∪(4,+∞)",
+        "(−∞,−1]∪[4,+∞)"
+      ],
+      "correct": 2,
+      "explanation": "开口向上，两根外为正，严格>不含端点。",
+      "id": 3,
+      "chapter": "理解与随堂检查"
+    },
+    {
+      "title": "负系数改变符号",
+      "type": "content",
+      "content": "<p>解 −(x−2)(x+3)≥0，乘 −1 得 (x−2)(x+3)≤0。</p><p>所以 x∈[−3,2]。也可在模型观察二次函数开口与零点；注意顶点横坐标不一定是零点。</p>",
+      "model": "quadratic",
+      "id": 4,
+      "chapter": "理解与随堂检查"
+    },
+    {
+      "title": "重根",
+      "type": "question",
+      "question": "解 (x−3)²≤0。",
+      "options": [
+        "R",
+        "∅",
+        "(−∞,3]",
+        "{3}"
+      ],
+      "correct": 3,
+      "explanation": "平方非负，只有平方等于0时满足≤0，因此 x=3。",
+      "id": 5,
+      "chapter": "理解与随堂检查"
+    },
+    {
+      "title": "无实根",
+      "type": "question",
+      "question": "x²+4>0 的解集？",
+      "options": [
+        "R",
+        "∅",
+        "x>0",
+        "x≠−2"
+      ],
+      "correct": 0,
+      "explanation": "x²≥0，x²+4≥4>0，对任何实数均成立。",
+      "id": 6,
+      "chapter": "理解与随堂检查"
+    },
+    {
+      "title": "去做真正的新题",
+      "type": "content",
+      "content": "<p>书面题：自己选择一个区间内测试点和一个区间外测试点来检查符号。</p><p class=\"tip\">回主站 m06 二次不等式 / m15 零点 选择未见过的独立 A 组；另一天使用不同 B 组。课件翻完或随堂答对不代表结课。</p>",
+      "id": 7,
+      "chapter": "课堂接续"
+    }
+  ]
+}

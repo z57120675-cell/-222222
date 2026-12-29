@@ -1,0 +1,95 @@
+{
+  "title": "平面向量与解三角形入口",
+  "subject": "数学",
+  "description": "月白原创短课：先作答再看解析；随堂互动不计正式 A/B 验收。",
+  "pages": [
+    {
+      "title": "向量是带方向的量",
+      "type": "content",
+      "content": "<p>向量 (x,y) 的模为 √(x²+y²)。加法对应分量相加；数乘对应各分量乘同一个数。零向量没有确定方向。</p>",
+      "id": 1,
+      "chapter": "理解与随堂检查"
+    },
+    {
+      "title": "坐标加法",
+      "type": "question",
+      "question": "a=(2,−1)，b=(−3,5)，a+b=? ",
+      "options": [
+        "(−1,4)",
+        "(1,−4)",
+        "(5,4)",
+        "(−6,−5)"
+      ],
+      "correct": 0,
+      "explanation": "分别算 2−3=−1、−1+5=4。",
+      "id": 2,
+      "chapter": "理解与随堂检查"
+    },
+    {
+      "title": "数量积桥梁",
+      "type": "content",
+      "content": "<p>a·b=x₁x₂+y₁y₂=|a||b|cosθ。非零向量垂直 ⇔ 数量积为0。</p><p>数量积是数，不是向量；零向量不用于求夹角。</p>",
+      "id": 3,
+      "chapter": "理解与随堂检查"
+    },
+    {
+      "title": "垂直检查",
+      "type": "question",
+      "question": "非零 a=(2,1)，b=(1,−2)，关系是？",
+      "options": [
+        "平行同向",
+        "平行反向",
+        "垂直",
+        "夹角60°"
+      ],
+      "correct": 2,
+      "explanation": "2×1+1×(−2)=0，因此垂直。",
+      "id": 4,
+      "chapter": "理解与随堂检查"
+    },
+    {
+      "title": "边角对应公式",
+      "type": "content",
+      "content": "<p>三角形 ABC 中 a,b,c 分别为 A,B,C 的对边。余弦定理 a²=b²+c²−2bc cosA；正弦定理 a/sinA=b/sinB=c/sinC。</p><p>两边及夹角可先用余弦定理。边角对应必须先标清。</p>",
+      "id": 5,
+      "chapter": "理解与随堂检查"
+    },
+    {
+      "title": "余弦定理",
+      "type": "question",
+      "question": "b=3，c=4，A=90°，a=? ",
+      "options": [
+        "7",
+        "5",
+        "1",
+        "√7"
+      ],
+      "correct": 1,
+      "explanation": "cos90°=0，a²=3²+4²=25，a=5。",
+      "id": 6,
+      "chapter": "理解与随堂检查"
+    },
+    {
+      "title": "正弦定理",
+      "type": "question",
+      "question": "A=30°，B=90°，a=2，则 b=? ",
+      "options": [
+        "1",
+        "2",
+        "2√3",
+        "4"
+      ],
+      "correct": 3,
+      "explanation": "b=a·sinB/sinA=2×1/(1/2)=4。",
+      "id": 7,
+      "chapter": "理解与随堂检查"
+    },
+    {
+      "title": "去做真正的新题",
+      "type": "content",
+      "content": "<p>先画三角形写出边角对应，再完成一道给两边夹角求第三边的纸笔题；另有站内向量互动模型可辅助。</p><p class=\"tip\">回主站 m19 平面向量 / m20 解三角形 选择未见过的独立 A 组；另一天使用不同 B 组。课件翻完或随堂答对不代表结课。</p>",
+      "id": 8,
+      "chapter": "课堂接续"
+    }
+  ]
+}

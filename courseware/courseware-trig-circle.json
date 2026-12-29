@@ -1,0 +1,95 @@
+{
+  "title": "弧度与单位圆",
+  "subject": "数学",
+  "description": "月白原创短课：先作答再看解析；随堂互动不计正式 A/B 验收。",
+  "pages": [
+    {
+      "title": "角度换成弧度",
+      "type": "content",
+      "content": "<p>180°=π rad，360°=2π rad。角度乘 π/180 得弧度；弧度乘 180/π 得度数。</p><p>90°=π/2，60°=π/3，45°=π/4，30°=π/6。</p>",
+      "id": 1,
+      "chapter": "理解与随堂检查"
+    },
+    {
+      "title": "弧度转换",
+      "type": "question",
+      "question": "150° 对应哪个弧度？",
+      "options": [
+        "3π/4",
+        "5π/6",
+        "π/3",
+        "2π/3"
+      ],
+      "correct": 1,
+      "explanation": "150×π/180=5π/6。",
+      "id": 2,
+      "chapter": "理解与随堂检查"
+    },
+    {
+      "title": "把三角函数看成坐标",
+      "type": "content",
+      "content": "<p>单位圆半径为 1。终边与圆交于 P，则 cosθ=x，sinθ=y；tanθ=y/x（x≠0）。</p><svg viewBox='0 0 320 220' class='illustration'><line x1='20' y1='112' x2='300' y2='112' stroke='#9ca3af' stroke-width='2'/><line x1='160' y1='12' x2='160' y2='210' stroke='#9ca3af' stroke-width='2'/><circle cx='160' cy='112' r='80' fill='none' stroke='#a78bfa' stroke-width='2'/><line x1='160' y1='112' x2='200' y2='43' stroke='#6d28d9' stroke-width='3'/><line x1='200' y1='43' x2='200' y2='112' stroke='#059669' stroke-width='2'/><circle cx='200' cy='43' r='4' fill='#6d28d9'/><text x='210' y='37' fill='#5b21b6' font-size='14'>P(cosθ,sinθ)</text><text x='171' y='105' font-size='14' fill='#5b21b6'>θ</text><text x='203' y='81' font-size='14' fill='#059669'>sinθ</text><text x='178' y='130' font-size='14' fill='#5b21b6'>cosθ</text><text x='285' y='105' font-size='14' fill='#4b5563'>x</text><text x='167' y='18' font-size='14' fill='#4b5563'>y</text></svg><p>图中 θ=60°，横坐标1/2，纵坐标√3/2。</p>",
+      "id": 3,
+      "chapter": "理解与随堂检查"
+    },
+    {
+      "title": "象限与符号",
+      "type": "question",
+      "question": "θ 在第二象限，sinθ 与 cosθ 的符号？",
+      "options": [
+        "都正",
+        "都负",
+        "sin负、cos正",
+        "sin正、cos负"
+      ],
+      "correct": 3,
+      "explanation": "第二象限 x<0、y>0；cos 对应横坐标，sin 对应纵坐标。",
+      "id": 4,
+      "chapter": "理解与随堂检查"
+    },
+    {
+      "title": "特殊角不是死背",
+      "type": "content",
+      "content": "<p>30°、60°：用 30°–60°–90°三角形边长1:√3:2；45°：等腰直角三角形1:1:√2。</p><p>sin30°=1/2、cos30°=√3/2；sin60°=√3/2、cos60°=1/2；sin45°=cos45°=√2/2。</p>",
+      "id": 5,
+      "chapter": "理解与随堂检查"
+    },
+    {
+      "title": "特殊角迁移",
+      "type": "question",
+      "question": "cos(π/3) 等于？",
+      "options": [
+        "1/2",
+        "√3/2",
+        "−1/2",
+        "√2/2"
+      ],
+      "correct": 0,
+      "explanation": "π/3=60°，横坐标为1/2。",
+      "id": 6,
+      "chapter": "理解与随堂检查"
+    },
+    {
+      "title": "负角与象限",
+      "type": "question",
+      "question": "sin(−π/6) 等于？",
+      "options": [
+        "1/2",
+        "−√3/2",
+        "−1/2",
+        "√3/2"
+      ],
+      "correct": 2,
+      "explanation": "负30°在第四象限，纵坐标是 −1/2。",
+      "id": 7,
+      "chapter": "理解与随堂检查"
+    },
+    {
+      "title": "去做真正的新题",
+      "type": "content",
+      "content": "<p>绘制单位圆，标四个象限的正负号以及 30°、45°、60° 坐标，不看讲义。</p><p class=\"tip\">回主站 m16 任意角与三角函数 选择未见过的独立 A 组；另一天使用不同 B 组。课件翻完或随堂答对不代表结课。</p>",
+      "id": 8,
+      "chapter": "课堂接续"
+    }
+  ]
+}

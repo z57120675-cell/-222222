@@ -1,0 +1,440 @@
+[
+  {
+    "id": "written-math-log",
+    "subject": "数学",
+    "title": "对数不等式：定义域与端点",
+    "stem": "设 f(x)=log₂(x−1)。\n（1）写出 f(x) 的定义域。\n（2）解不等式 f(x)≤2，写出使用的对数函数性质、求解过程和最终解集。",
+    "topicIds": [
+      "m07",
+      "m14"
+    ],
+    "suggestedMinutes": 8,
+    "rubric": [
+      {
+        "id": "written-math-log-domain",
+        "label": "定义域限制",
+        "points": 1,
+        "criterion": "明确写真数 x−1>0，并得到 x>1（或直接写出定义域 (1,+∞)）。"
+      },
+      {
+        "id": "written-math-log-mono",
+        "label": "判断单调性",
+        "points": 1,
+        "criterion": "明确底数 2>1，所以以 2 为底的对数函数递增；或写出等价、正确的指数式转化依据。"
+      },
+      {
+        "id": "written-math-log-convert",
+        "label": "转化右端",
+        "points": 1,
+        "criterion": "写出 2=log₂4 或 2²=4，用于将不等式转化。"
+      },
+      {
+        "id": "written-math-log-upper",
+        "label": "解出上界",
+        "points": 1,
+        "criterion": "由 x−1≤4 得到 x≤5；若直接列出该等价关系且无不等号方向错误也得分。"
+      },
+      {
+        "id": "written-math-log-final",
+        "label": "最终解集",
+        "points": 1,
+        "criterion": "最终给出 1<x≤5 或 (1,5]，体现 1 不取、5 可取。此项即使未写过程也可独立得分。"
+      }
+    ],
+    "referenceAnswer": "最低限度正确答案：（1）(1,+∞)；（2）(1,5]。\n完整过程：真数 x−1>0，故 x>1。因底数 2>1，log₂x 在正数范围内递增；且 2=log₂4。在 x>1 的前提下，log₂(x−1)≤log₂4 等价于 x−1≤4，即 x≤5。将它与定义域取交集，得 (1,5]。只写最终答案可以核到定义域和最终解集项，不能代替中间推导。",
+    "commonMistakes": [
+      "把真数条件写成 x−1≥0，错误地包含 x=1。",
+      "把递增函数取对数的不等号方向反写。",
+      "只得到 x≤5，没有与定义域取交集。",
+      "把 2 当作真数上界，忘记 2=log₂4。"
+    ]
+  },
+  {
+    "id": "written-math-quadratic",
+    "subject": "数学",
+    "title": "二次函数的闭区间最值",
+    "stem": "已知 f(x)=x²−6x+5，x∈[1,4]。用配方法或其他正确方法，求 f(x) 在该区间的最大值、最小值及各自对应的 x；说明为什么需要考查两个端点。写出必要过程。",
+    "topicIds": [
+      "m09",
+      "m10"
+    ],
+    "suggestedMinutes": 10,
+    "rubric": [
+      {
+        "id": "written-math-quadratic-form",
+        "label": "得到顶点信息",
+        "points": 1,
+        "criterion": "正确配方为 (x−3)²−4，或用其他正确方法求出顶点 (3,−4)。"
+      },
+      {
+        "id": "written-math-quadratic-vertex",
+        "label": "定位区间内极小点",
+        "points": 1,
+        "criterion": "写明开口向上（二次项系数为正）且顶点横坐标 3∈[1,4]，或者说明函数先减后增且分界点在区间内。"
+      },
+      {
+        "id": "written-math-quadratic-min",
+        "label": "最小值及取值点",
+        "points": 1,
+        "criterion": "写出最小值 −4，在 x=3 取得。数值和对应点都要正确。"
+      },
+      {
+        "id": "written-math-quadratic-ends",
+        "label": "计算端点值",
+        "points": 1,
+        "criterion": "写出 f(1)=0 和 f(4)=−3，两个端点值都正确。"
+      },
+      {
+        "id": "written-math-quadratic-why",
+        "label": "解释最大值候选",
+        "points": 1,
+        "criterion": "说明开口向上且顶点为最小点，闭区间最大值只能在端点取得；或用单调性/到对称轴的距离作等价说明。"
+      },
+      {
+        "id": "written-math-quadratic-max",
+        "label": "最大值及取值点",
+        "points": 1,
+        "criterion": "给出最大值 0，在 x=1 取得。数值和对应点都要正确。"
+      }
+    ],
+    "referenceAnswer": "最低限度正确答案：最小值 −4（x=3）；最大值 0（x=1）。\n完整过程：f(x)=(x−3)²−4，开口向上，顶点横坐标 3 位于 [1,4] 内，故最小值为 −4，在 x=3 处取得。函数在 [1,3] 上递减、[3,4] 上递增，最大值须比较端点。f(1)=0，f(4)=−3，因此最大值为 0，在 x=1 取得。其他正确的顶点或单调性论证也可以。",
+    "commonMistakes": [
+      "配方时漏减 9，得到错误常数项。",
+      "把 x=3 当成最小值，而不是最小值对应的横坐标。",
+      "只求顶点最值，不比较限制区间两端。",
+      "把整个实数范围内没有最大值与本题闭区间情况混淆。"
+    ]
+  },
+  {
+    "id": "written-physics-motion",
+    "subject": "物理",
+    "title": "分段运动：位移、路程与平均速度",
+    "stem": "一小车沿同一条直线运动，取向东为正方向。在 0～3 s 内小车一直向东，在 3～5 s 内一直向西。记录位置：t=0 s 时 x=2 m，t=3 s 时 x=8 m，t=5 s 时 x=4 m。\n（1）求全程的位移和路程。\n（2）求全程的平均速度和平均速率。\n（3）求最后 2 s 的平均速度。列式、写出单位，速度或位移的方向用正负号或文字说明。",
+    "topicIds": [
+      "p01",
+      "p02"
+    ],
+    "suggestedMinutes": 10,
+    "rubric": [
+      {
+        "id": "written-physics-motion-disp",
+        "label": "全程位移",
+        "points": 1,
+        "criterion": "以末位置减初位置列式 4−2 或等价式，并得到 +2 m（向东）；仅写 2 m 且没说明方向不能满足此项。"
+      },
+      {
+        "id": "written-physics-motion-dist",
+        "label": "全程路程",
+        "points": 1,
+        "criterion": "按两段距离相加列出 |8−2|+|4−8|（或 6+4），结果为 10 m。"
+      },
+      {
+        "id": "written-physics-motion-avgvel",
+        "label": "全程平均速度",
+        "points": 1,
+        "criterion": "用全程位移除以 5 s，结果为 +0.4 m/s（向东）。"
+      },
+      {
+        "id": "written-physics-motion-avgspeed",
+        "label": "全程平均速率",
+        "points": 1,
+        "criterion": "用全程路程除以 5 s，结果为 2 m/s。平均速率不带方向。"
+      },
+      {
+        "id": "written-physics-motion-last",
+        "label": "末段平均速度",
+        "points": 1,
+        "criterion": "以 (4−8)/(5−3) 或等价式计算出 −2 m/s（向西）。"
+      }
+    ],
+    "referenceAnswer": "最低限度正确答案：（1）位移 +2 m（向东），路程 10 m；（2）平均速度 +0.4 m/s（向东），平均速率 2 m/s；（3）平均速度 −2 m/s（向西）。\n完整列式：Δx=4−2=+2 m，s=|8−2|+|4−8|=6+4=10 m。平均速度 v̄=Δx/5=+0.4 m/s；平均速率=10/5=2 m/s。最后 2 s 的平均速度=(4−8)/(5−3)=−2 m/s。本题评分项同时检查相应公式、数值和单位；只有最终结果而不列式，不自动获得这些过程分。",
+    "commonMistakes": [
+      "把全程的末位置 4 m 当成位移。",
+      "把位移的绝对值 2 m 当作全程路程。",
+      "平均速度使用路程而不是位移。",
+      "末段除以总时间 5 s，或漏写速度的负号。"
+    ]
+  },
+  {
+    "id": "written-physics-force",
+    "subject": "物理",
+    "title": "水平受力与牛顿第二定律",
+    "stem": "质量为 2 kg 的物块在水平粗糙地面上向右滑动，受到水平向右的拉力 10 N，滑动摩擦力大小为 4 N。取向右为正方向，重力加速度 g=10 m/s²，物块没有竖直方向的加速度。\n（1）列出物块受到的四个力，并标明方向。\n（2）沿竖直方向列式求支持力大小。\n（3）沿水平方向列式求加速度的大小和方向。可用文字列力，不强制绘图。",
+    "topicIds": [
+      "p04",
+      "p05"
+    ],
+    "suggestedMinutes": 10,
+    "rubric": [
+      {
+        "id": "written-physics-force-vertical",
+        "label": "竖直受力",
+        "points": 1,
+        "criterion": "写出重力竖直向下、地面对物块的支持力竖直向上，两力及方向都正确。"
+      },
+      {
+        "id": "written-physics-force-horizontal",
+        "label": "水平受力",
+        "points": 1,
+        "criterion": "写出拉力向右、滑动摩擦力向左，两力及方向都正确。"
+      },
+      {
+        "id": "written-physics-force-v-eq",
+        "label": "竖直列式",
+        "points": 1,
+        "criterion": "写出竖直方向合力为零且 N−mg=0（或等价式），不把支持力与重力错误地当成同一力。"
+      },
+      {
+        "id": "written-physics-force-normal",
+        "label": "支持力大小",
+        "points": 1,
+        "criterion": "支持力 N=20 N（数值、单位正确），此项可独立核对。"
+      },
+      {
+        "id": "written-physics-force-h-eq",
+        "label": "水平列式",
+        "points": 1,
+        "criterion": "有向右为正的合力方程 F−f=ma，或代数等价式。"
+      },
+      {
+        "id": "written-physics-force-acc",
+        "label": "加速度",
+        "points": 1,
+        "criterion": "给出 a=+3 m/s² 或大小 3 m/s²、方向向右，数值、单位、方向正确。"
+      }
+    ],
+    "referenceAnswer": "最低限度正确答案：重力向下、支持力向上、拉力向右、摩擦力向左；支持力 20 N；加速度 3 m/s²，向右。\n完整列式：竖直方向 aᵧ=0，所以 N−mg=0，得 N=2×10=20 N。水平方向以右为正，由牛顿第二定律 F−f=ma，代入 10−4=2a，得 a=+3 m/s²。只写正确结果可核对应结果项，但不能代替方程分。",
+    "commonMistakes": [
+      "漏掉地面对物块的支持力。",
+      "误以为滑动摩擦一定与拉力方向相同。",
+      "把四个力的大小全部直接相加。",
+      "把合力 6 N 写成加速度 6 m/s²，忘记除以质量。"
+    ]
+  },
+  {
+    "id": "written-chem-precipitate",
+    "subject": "化学",
+    "title": "硫酸钡沉淀：离子反应与物质的量",
+    "stem": "将 50.0 mL、0.200 mol/L 的 BaCl₂ 溶液与足量 Na₂SO₄ 溶液混合。假设反应充分且生成的 BaSO₄ 完全沉淀。已知 M(BaSO₄)=233 g/mol。\n（1）写出配平的化学方程式和净离子方程式，指出旁观离子。\n（2）计算参加反应的 BaCl₂ 的物质的量。\n（3）计算生成 BaSO₄ 的物质的量及质量。要求列式，写出单位。",
+    "topicIds": [
+      "c02",
+      "c03",
+      "c04"
+    ],
+    "suggestedMinutes": 12,
+    "rubric": [
+      {
+        "id": "written-chem-precipitate-molecular",
+        "label": "分子方程式",
+        "points": 1,
+        "criterion": "正确写出 BaCl₂+Na₂SO₄→BaSO₄↓+2NaCl（允许用等号代替箭头，沉淀用 (s) 标记也可）。"
+      },
+      {
+        "id": "written-chem-precipitate-ionic",
+        "label": "净离子方程式",
+        "points": 1,
+        "criterion": "正确写出 Ba²⁺+SO₄²⁻→BaSO₄↓（或标 (s)）；物质、系数、电荷和沉淀状态均正确。"
+      },
+      {
+        "id": "written-chem-precipitate-spectators",
+        "label": "旁观离子",
+        "points": 1,
+        "criterion": "明确 Na⁺ 和 Cl⁻ 是旁观离子，两种均正确且不列参与反应的离子。"
+      },
+      {
+        "id": "written-chem-precipitate-volume",
+        "label": "体积换算",
+        "points": 1,
+        "criterion": "明确 50.0 mL=0.0500 L（或正确等值表示）。"
+      },
+      {
+        "id": "written-chem-precipitate-moles",
+        "label": "氯化钡物质的量",
+        "points": 1,
+        "criterion": "使用 n=cV，得到 n(BaCl₂)=0.200×0.0500=0.0100 mol，数值和单位正确。"
+      },
+      {
+        "id": "written-chem-precipitate-ratio",
+        "label": "沉淀物质的量",
+        "points": 1,
+        "criterion": "说明按配平方程 1:1 的物质的量关系且硫酸钠足量，故 n(BaSO₄)=0.0100 mol；用等价守恒关系也可。"
+      },
+      {
+        "id": "written-chem-precipitate-mass",
+        "label": "沉淀质量",
+        "points": 1,
+        "criterion": "写出 m=nM 或等价计算，得到 0.0100×233=2.33 g，单位正确。"
+      }
+    ],
+    "referenceAnswer": "最低限度正确答案：BaCl₂+Na₂SO₄→BaSO₄↓+2NaCl；Ba²⁺+SO₄²⁻→BaSO₄↓；旁观离子 Na⁺、Cl⁻；n(BaCl₂)=0.0100 mol，n(BaSO₄)=0.0100 mol，m(BaSO₄)=2.33 g。\n完整过程：50.0 mL=0.0500 L，n(BaCl₂)=cV=0.200×0.0500 mol=0.0100 mol。硫酸钠足量，BaCl₂ 与 BaSO₄ 的物质的量比为 1:1，故 n(BaSO₄)=0.0100 mol。m=nM=0.0100×233 g=2.33 g。数值上等价的 0.01 mol 可接受，不因尾零书写不同额外扣分。只列数值不列式不满足定量过程项。",
+    "commonMistakes": [
+      "化学方程式忘记在 NaCl 前写系数 2。",
+      "净离子方程式仍保留 Na⁺、Cl⁻，或漏掉硫酸根的 2− 电荷。",
+      "把 50.0 mL 直接作为以 L 为单位的体积计算。",
+      "把 BaSO₄ 的物质的量与质量混淆。"
+    ]
+  },
+  {
+    "id": "written-bio-experiment",
+    "subject": "生物",
+    "title": "光照与水草放氧实验论证",
+    "stem": "某同学研究光照强度对水草净放氧量的影响：用同种、质量相同的水草，置于水温均为 25 ℃、二氧化碳供应量相同的装置，每次观察 10 min。A 组光照强度为 1 000 lx，测得净放氧体积平均为 2.0 mL；B 组光照强度为 3 000 lx，平均为 5.0 mL。每组均独立重复 3 次。\n（1）指出本实验的自变量、因变量，并写出至少两个应控制相同的无关变量。\n（2）引用具体数据，写出本实验能支持的结论。\n（3）有人据此断定“3 000 lx 就是该水草净放氧量最大的光照强度”。这一断定是否有足够依据？说明理由。",
+    "topicIds": [
+      "b06",
+      "b19"
+    ],
+    "suggestedMinutes": 10,
+    "rubric": [
+      {
+        "id": "written-bio-experiment-iv",
+        "label": "自变量",
+        "points": 1,
+        "criterion": "写出光照强度（两组为 1 000 lx 与 3 000 lx），非水温等控制变量。"
+      },
+      {
+        "id": "written-bio-experiment-dv",
+        "label": "因变量",
+        "points": 1,
+        "criterion": "写出相同 10 min 内的净放氧体积/净放氧量；接受等价表述，不把光照强度当因变量。"
+      },
+      {
+        "id": "written-bio-experiment-control",
+        "label": "控制变量",
+        "points": 1,
+        "criterion": "写出题干已控制相同的至少两项：水草种类、水草质量、水温、二氧化碳供应量、测量时长；不能将自变量列入。"
+      },
+      {
+        "id": "written-bio-experiment-data",
+        "label": "引用数据",
+        "points": 1,
+        "criterion": "同时正确引用 A 组与 B 组光照强度及相应净放氧量（1 000 lx 为 2.0 mL；3 000 lx 为 5.0 mL），或以明确可对应的比较数据等价表述。"
+      },
+      {
+        "id": "written-bio-experiment-conclusion",
+        "label": "限定范围的结论",
+        "points": 1,
+        "criterion": "说明在所给实验条件下，光照由 1 000 lx 增到 3 000 lx 时，相同时间的净放氧量增加；不无条件推广到所有光照强度。"
+      },
+      {
+        "id": "written-bio-experiment-limit",
+        "label": "结论边界",
+        "points": 1,
+        "criterion": "明确不能确定最适光照强度，理由是只比较了两个光照强度、未测试更高/中间等水平，不能确定峰值。"
+      }
+    ],
+    "referenceAnswer": "最低限度正确答案：自变量为光照强度；因变量为 10 min 净放氧量；控制水温、水草质量等。在其他条件相同时，1 000 lx（2.0 mL）与 3 000 lx（5.0 mL）相比，后者净放氧量更大。不能断言 3 000 lx 最大，仅测试两种强度。\n完整论证：控制种类、质量、水温、CO₂ 供应及观察时长，改变光照强度，以单位观察时段净放氧体积作为因变量。B 组 5.0 mL 高于 A 组 2.0 mL，所以在本实验两种强度和所给条件下，提高光照强度伴随净放氧量增加。只测两种水平，没有更完整的强度—净放氧量关系和峰值信息，因此无法推出 3 000 lx 是最大净放氧量对应的强度。这里比较净放氧量，不直接声称测得了总光合速率。",
+    "commonMistakes": [
+      "将光照强度写成无关变量，或将水温作为自变量。",
+      "只给出‘光越强越好’而不引用两组数据。",
+      "用仅有两个水平的结果断定存在全局最适光照。",
+      "把净放氧量与总光合作用放氧量直接等同。"
+    ]
+  },
+  {
+    "id": "written-chinese-reading",
+    "subject": "语文",
+    "title": "证据式阅读：把门开在需要的时候",
+    "stem": "阅读下面原创短文，回答问题。\n小书屋原本每天 17 点关门。林阿姨想让更多人借书，便把关门时间推迟到 18 点，可头三天的借书登记数没有增加。她留心观察，发现一些孩子放学后得赶回家照顾弟弟妹妹，部分成年人吃过晚饭才有空。于是，她将周三、周五原定 17—18 点的值班挪到 19—20 点。两周后，她发现这些晚间时段的借书登记明显多于原先 17—18 点的登记。她在记录本上写道：“门开得久，不如开在大家有空的时候。”\n（1）第一次延长开放时间效果不佳后，林阿姨具体做了怎样的调整？\n（2）结合至少两处具体的文本信息，解释最后一句话的含义。",
+    "topicIds": [
+      "y01",
+      "y04"
+    ],
+    "suggestedMinutes": 10,
+    "rubric": [
+      {
+        "id": "written-chinese-reading-change",
+        "label": "准确概括调整",
+        "points": 1,
+        "criterion": "写出周三、周五将原来 17—18 点的值班改至 19—20 点；准确说明调换时段而非再加长一小时。"
+      },
+      {
+        "id": "written-chinese-reading-evidence",
+        "label": "两处文本证据",
+        "points": 2,
+        "criterion": "每处准确、彼此不同且与说明相关的文本证据得 1 分，最多 2 分。例如首次推迟至 18 点但前三天登记未增加；部分孩子放学后赶回家照顾弟妹或成年人晚饭后有空；调整到晚间后登记明显增多。同一信息换说法不重复计分。"
+      },
+      {
+        "id": "written-chinese-reading-meaning",
+        "label": "概括句意",
+        "points": 1,
+        "criterion": "解释开放服务不能只追求时长，还须使开放时段契合读者实际可用时间；或表达同义观点。"
+      },
+      {
+        "id": "written-chinese-reading-reason",
+        "label": "证据支撑解释",
+        "points": 1,
+        "criterion": "把至少一处所引证据与观点建立明确联系，例如读者先前无空闲，所以单纯延长时间无效，而调整到合适时段提高利用率。"
+      }
+    ],
+    "referenceAnswer": "最低限度正确答案：（1）把周三、周五的 17—18 点值班移到 19—20 点。（2）开放时间要配合读者实际可用时间，不能只看时长。\n参考完整回答：她将周三、周五的值班由 17—18 点挪到 19—20 点。起初延长开放到 18 点，却没有增加前三天的借书登记；她观察到部分成年人晚饭后才有空，而调整时段后晚间登记明显增多。这说明开放服务应该适应实际读者的时间安排，而非只追求开放时间长。引用其他准确且相关的文中细节，配合合理的解释，同样可得分。最低答案没有两处具体证据，不能自动获得证据项和论证项。",
+    "commonMistakes": [
+      "误写成每天从 18 点继续延长到 20 点。",
+      "只复述最后一句，不解释其服务理念。",
+      "提出文中未出现的原因，如所有读者都不喜欢书屋。",
+      "把借书登记增加解释成读者人数必然增加或所有读者的需求都已满足。"
+    ]
+  },
+  {
+    "id": "written-japanese-note",
+    "subject": "日语",
+    "title": "基础实用短文：图书馆学习邀请",
+    "stem": "请用日语给同学铃木发一则简短而礼貌的邀请便条，约对方周六下午 2 点在学校图书馆见面，一起学习日语。写 3～5 个独立的日语简单句或礼貌表达（称呼、署名不计句数）。可用假名代替不会写的汉字。\n词汇提示：土曜日（どようび）、午後（ごご）、図書館（としょかん）、日本語（にほんご）、勉強します（べんきょうします）、いっしょに、会います（あいます）。",
+    "topicIds": [
+      "j07",
+      "j08",
+      "j18"
+    ],
+    "suggestedMinutes": 12,
+    "rubric": [
+      {
+        "id": "written-japanese-note-addressee",
+        "label": "称呼明确",
+        "points": 1,
+        "criterion": "明确写出面向铃木的称呼，例如 鈴木さん、すずきさん；可采用适合便条的其他礼貌称呼。"
+      },
+      {
+        "id": "written-japanese-note-time",
+        "label": "时间信息",
+        "points": 1,
+        "criterion": "表达周六下午 2 点，例如 土曜日の午後2時 或 どようびのごごにじ；周次、上午/下午、小时均准确。"
+      },
+      {
+        "id": "written-japanese-note-place",
+        "label": "地点信息",
+        "points": 1,
+        "criterion": "明确学校图书馆，例如 学校の図書館、がっこうのとしょかん；仅写图书馆而未给出学校限定信息不满足本项。"
+      },
+      {
+        "id": "written-japanese-note-purpose",
+        "label": "学习目的",
+        "points": 1,
+        "criterion": "明确表达一起学习日语，例如 一緒に日本語を勉強する/勉強します；表达合理清楚、意思等价即可。"
+      },
+      {
+        "id": "written-japanese-note-invite",
+        "label": "邀请及见面意图",
+        "points": 1,
+        "criterion": "用明确邀请或相约表达，能使对方知道希望见面同行学习，例如 会いませんか、いっしょに勉強しましょう、図書館で勉強しませんか 等，不强求固定句式。"
+      },
+      {
+        "id": "written-japanese-note-length",
+        "label": "篇幅要求",
+        "points": 1,
+        "criterion": "除称呼、署名外，写有 3～5 个独立表达（问候和礼貌结语也可作为独立表达），不要求统一标点风格。"
+      },
+      {
+        "id": "written-japanese-note-language",
+        "label": "可理解且得体",
+        "points": 1,
+        "criterion": "整体采用适合给同学的礼貌表达，语义可理解，时间地点助词和常用句型基本正确；不因偶尔轻微笔误或使用假名而扣分。若错误使整体信息难以辨认则不得此项。"
+      }
+    ],
+    "referenceAnswer": "最低限度信息：铃木、周六下午 2 点、学校图书馆、邀请见面并一起学习日语。只写信息词组不足以获得句数、完整表达和语言得体项。\n参考完整便条：\n鈴木さん、\nこんにちは。\n土曜日の午後2時に学校の図書館で会いませんか。\nいっしょに日本語を勉強しませんか。\nよろしくお願いします。\n这个范例含四个独立表达（不计称呼），供初学者对照。使用平假名写 すずきさん、どようび、がっこうのとしょかん 等也可以；含义相同且自然的其他邀请句式同样接受。",
+    "commonMistakes": [
+      "漏写下午（午後）或把日期写错。",
+      "地点只写 学校 而漏写 図書館。",
+      "只写 日本語 而没有表达一起学习的邀请。",
+      "把地点助词 で 和时间助词 に 混用，导致表达不清。"
+    ]
+  }
+]

@@ -1,24 +1,25 @@
-# 月白自习室 · V21 开发副本
+# 月白自习室 · V26 独立开发副本
 
-此仓库是 V21 源码快照，供独立修改；原版另行私密备份。保留 680 道主练习、14 道回测变式、134 个知识点与课件。未包含个人答题进度、线上数据库、密钥或线上账号数据。源码中原先预置的个人聊天作答和知识点历史已移除。原站 ID 和域名已改为占位符，防止此副本连接原站。
+由已脱敏的 V21 开发版更新至 V26。保留 680 道主练习、14 道回测变式、134 个知识点；新增数学限时小卷、六科主观题、复习工作台、卡壳诊断室及 16 套课件（148 页、64 道随堂题）。没有真实学习历史、生产数据库、API 密钥、生产站 ID 或生产站登录配置。正式站不与此仓库自动同步。
 
 ## 本地运行
 
-需 Node.js 22.13+（API 测试使用 node:sqlite）。
+Node.js 22.13+（API 测试使用 node:sqlite）。
 ```sh
 node build.mjs
 npm run build
 npm run validate
 npm run dev
 ```
-本地打开终端显示的地址。课件路径为 /courseware。不要将生成文件当作主要编辑入口；修改根目录 JS/CSS、courseware 或 worker/progress.mjs 后重新生成。
+访问终端中的本地地址；入口 /courseware、/exams、/written、/review、/diagnosis。生成文件 worker/index.js 与 dist/ 不提交，修改根目录源码、模块或 worker/progress.mjs 后重新构建。
 
 ## 验证
-
 ```sh
 node api.test.mjs
-node v21.test.mjs
+node offline.test.mjs
+node v26.test.mjs
+node public-smoke.test.mjs
 ```
-旧版回归测试若引用历史 git commit，需要原项目历史；此仓库只导入 V21 快照，不包含旧版本历史。独立上线时须自行设置新项目 ID、域名、认证及 D1 绑定。禁止使用原站凭据。云同步依赖可信认证网关，不能直接作为公开的无认证 Worker 发布。
+V26 测试使用脱敏 V21 内容哈希核对旧课件及关键源码，其他历史回归脚本保留供参考；涉及原站 Git 历史的断言不适用于独立副本。上线必须配置独立项目 ID、域名、可信认证网关及 D1 绑定，不得使用正式站凭据或连接其数据库。题库答案为客户端训练用途，非保密考试系统。
 
-第三方资源的许可证见 assets 目录。
+第三方资源许可证见 assets 目录。开发以独立分支及小步提交为主；更改经评审后才考虑合并正式站。

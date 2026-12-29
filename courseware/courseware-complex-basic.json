@@ -1,0 +1,73 @@
+{
+  "title": "复数快速入口",
+  "subject": "数学",
+  "description": "月白原创短课：先作答再看解析；随堂互动不计正式 A/B 验收。",
+  "pages": [
+    {
+      "title": "先认实部与虚部",
+      "type": "content",
+      "content": "<p>复数 z=a+bi（a,b∈R）；i²=−1。实部 a，虚部 b（不是 bi）。</p><p>共轭复数为 a−bi；模 |z|=√(a²+b²)。</p>",
+      "id": 1,
+      "chapter": "理解与随堂检查"
+    },
+    {
+      "title": "虚部",
+      "type": "question",
+      "question": "z=−3+4i 的虚部是？",
+      "options": [
+        "4i",
+        "−3",
+        "4",
+        "−4"
+      ],
+      "correct": 2,
+      "explanation": "虚部是 i 的实系数 4。",
+      "id": 2,
+      "chapter": "理解与随堂检查"
+    },
+    {
+      "title": "乘法和除法",
+      "type": "content",
+      "content": "<p>(a+bi)(c+di)=(ac−bd)+(ad+bc)i。</p><p>除法分子分母同乘分母的共轭，分母化为实数。</p><p>例：(1+i)/(1−i)=(1+i)²/2=i。</p>",
+      "id": 3,
+      "chapter": "理解与随堂检查"
+    },
+    {
+      "title": "乘法",
+      "type": "question",
+      "question": "(2+i)(1−i) 等于？",
+      "options": [
+        "3−i",
+        "1−i",
+        "3+i",
+        "2−2i"
+      ],
+      "correct": 0,
+      "explanation": "展开 2−2i+i−i²=3−i。",
+      "id": 4,
+      "chapter": "理解与随堂检查"
+    },
+    {
+      "title": "共轭与模",
+      "type": "question",
+      "question": "z=3−4i，|z| 与共轭分别是？",
+      "options": [
+        "7，3+4i",
+        "5，−3+4i",
+        "1，3−4i",
+        "5，3+4i"
+      ],
+      "correct": 3,
+      "explanation": "模=√(9+16)=5，共轭仅改变虚部符号。",
+      "id": 5,
+      "chapter": "理解与随堂检查"
+    },
+    {
+      "title": "去做真正的新题",
+      "type": "content",
+      "content": "<p>不看公式写一遍复数乘法及利用共轭进行除法的理由。</p><p class=\"tip\">回主站 m21 复数 选择未见过的独立 A 组；另一天使用不同 B 组。课件翻完或随堂答对不代表结课。</p>",
+      "id": 6,
+      "chapter": "课堂接续"
+    }
+  ]
+}

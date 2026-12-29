@@ -1,0 +1,95 @@
+{
+  "title": "等差与等比数列",
+  "subject": "数学",
+  "description": "月白原创短课：先作答再看解析；随堂互动不计正式 A/B 验收。",
+  "pages": [
+    {
+      "title": "先识别变化规律",
+      "type": "content",
+      "content": "<p>等差：后一项减前一项为同一常数 d；等比：每一项均非零，后一项除以前一项为同一非零常数 q。</p><p>通项等差 aₙ=a₁+(n−1)d；等比 aₙ=a₁qⁿ⁻¹。</p>",
+      "id": 1,
+      "chapter": "理解与随堂检查"
+    },
+    {
+      "title": "等差通项",
+      "type": "question",
+      "question": "a₁=4，d=−2，a₅=? ",
+      "options": [
+        "−6",
+        "−4",
+        "4",
+        "12"
+      ],
+      "correct": 1,
+      "explanation": "a₅=4+4×(−2)=−4。",
+      "id": 2,
+      "chapter": "理解与随堂检查"
+    },
+    {
+      "title": "等比通项",
+      "type": "question",
+      "question": "a₁=3，q=2，a₄=? ",
+      "options": [
+        "12",
+        "18",
+        "48",
+        "24"
+      ],
+      "correct": 3,
+      "explanation": "a₄=3×2³=24。",
+      "id": 3,
+      "chapter": "理解与随堂检查"
+    },
+    {
+      "title": "求和：先找首末",
+      "type": "content",
+      "content": "<p>等差前 n 项和 Sₙ=n(a₁+aₙ)/2。两个式子首尾倒序相加即可推导。</p><p>等比：q≠1 时 Sₙ=a₁(1−qⁿ)/(1−q)；q=1 时 Sₙ=na₁。</p>",
+      "id": 4,
+      "chapter": "理解与随堂检查"
+    },
+    {
+      "title": "等差求和",
+      "type": "question",
+      "question": "等差数列2、5、8……前5项和？",
+      "options": [
+        "40",
+        "35",
+        "45",
+        "30"
+      ],
+      "correct": 0,
+      "explanation": "第5项=14，S₅=5(2+14)/2=40。",
+      "id": 5,
+      "chapter": "理解与随堂检查"
+    },
+    {
+      "title": "等比求和",
+      "type": "question",
+      "question": "等比数列1、3、9……前4项和？",
+      "options": [
+        "39",
+        "27",
+        "40",
+        "81"
+      ],
+      "correct": 2,
+      "explanation": "1+3+9+27=40，也可代求和公式。",
+      "id": 6,
+      "chapter": "理解与随堂检查"
+    },
+    {
+      "title": "书面过程",
+      "type": "content",
+      "content": "<p>若给 aₙ，求 Sₙ 先判断数列类型；若给 Sₙ，n≥2 时 aₙ=Sₙ−Sₙ₋₁，且 a₁=S₁。</p><p>不要把 n 与 n−1 混用。</p>",
+      "id": 7,
+      "chapter": "理解与随堂检查"
+    },
+    {
+      "title": "去做真正的新题",
+      "type": "content",
+      "content": "<p>把等差求和推导在纸上写一次；独立做求 n 或公差的变式。</p><p class=\"tip\">回主站 m30 等差等比 / m31 递推求和 选择未见过的独立 A 组；另一天使用不同 B 组。课件翻完或随堂答对不代表结课。</p>",
+      "id": 8,
+      "chapter": "课堂接续"
+    }
+  ]
+}

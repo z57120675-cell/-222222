@@ -1,0 +1,22 @@
+{
+  "courseware/courseware-function-foundations.json": "aa0fc68f815aad4f6b81765e635d340581ab1b66bd9c27648497daf5cf4087ee",
+  "courseware/courseware-exponential-logarithm.json": "fc6ed4518dee3c6b5fa890766552053974b147c15a80536b489d53d3a009fdff",
+  "courseware/courseware-motion-graphs.json": "ebfcd5ff57b7e5b6bfb8a09e93f3cacf3269b42d9ae6753b6000d0f54d7b341e",
+  "courseware/courseware-japanese-mora.json": "1f4944dc6827d8ebf8e01116cd14a8427e2831876ecc3d087cf66bd5ce8d3e17",
+  "courseware/courseware-sets-intervals.json": "420d1478c9472580f3634a4f11e655bd4aa4f3b55cc46c2dcfbc45438b49142c",
+  "courseware/courseware-physics-motion.json": "5886aea9327a6d03e0dd95adcbec478ff4bce92d2f19b95e9599e224f9288470",
+  "courseware/models.js": "fe25865975a8a4472953bd571de4c9d210a9bd5d19ac659b1f70bdb710f2a65e",
+  "courseware/player.js": "92bb33e1ce0f09656c02e0672dbe72d6eaec04dab55dc2778756885a70f9b56f",
+  "courseware/player.css": "6607b7f8d6e1249034e3944fd62313d3be33baa2acf652e060b468098167ec70",
+  "study.js": "8967e8b3f25469f09ced4fbed0d53d37dbc3639178f92794ca456151b216d5d7",
+  "topics.js": "7deb7b5aae7eb22cda06914330e47aca42667e196b61e647947dc8a2f2b50d40",
+  "lessons.js": "25ed3261f968068245da88c3b1ac1c61726caa7512e16a9dc43058a30ba93bd2",
+  "track.js": "b42a5a92429f5ff7b7f8f2118ea1a3d412f7be1afed4ef0ec8ba80a538ca41ee",
+  "practice.js": "c7d0821e0c62a4c7a2492c22017148294fc5f848f294dff2834900b8f5612434",
+  "journey.js": "8679e973def7f2c6d3e3ec9180612ad40498edb1b691516308d290a3d4a687bd",
+  "cloud.js": "5d0d0ea92d0f5c1e92217b8feed1c24f2bc4cdc071366eb281c8542b7359d43d",
+  "planner.js": "37d079eff8e5f3077547b79f6d8ab2421204bf3f4cc371f9967bd3eda8180008",
+  "worker/progress.mjs": "f30397cd128b3089cf446163a01d989de1c87423ab53c0960d16831f8c08761a",
+  "drizzle/0000_study_summary.sql": "f33eeea7ceeb70baaeac69dc2b439045cf3387af5d7dd67f23e23267a877c98c",
+  ".openai/hosting.json": "89ff9f3b4514f4964617286f01299908fb533c35e8175b4ea4f163c88993b70a"
+}
